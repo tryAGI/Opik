@@ -148,30 +148,28 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueueReviewer))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.FeedbackScoreAverage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.FeedbackScoreAverage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.Conditions))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ConditionGroup))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.ScoreCondition>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ScoreCondition))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.ConditionGroup>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::Opik.AutomationFilter>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.AutomationFilter>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationFilter))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationFilterOperator), TypeInfoPropertyName = "AutomationFilterOperator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ScoreConditionOperator), TypeInfoPropertyName = "ScoreConditionOperator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueueAnnotatorViewWrite))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueueAutomationWrite))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ConditionsWrite))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::Opik.AutomationFilterWrite>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.AutomationFilterWrite>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationFilterWrite))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueueWrite))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueueWriteScope), TypeInfoPropertyName = "AnnotationQueueWriteScope2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ConditionGroupWrite))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.ScoreConditionWrite>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ScoreConditionWrite))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.ConditionGroupWrite>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ScoreConditionWriteOperator), TypeInfoPropertyName = "ScoreConditionWriteOperator2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationFilterWriteOperator), TypeInfoPropertyName = "AutomationFilterWriteOperator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueueBatch))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.AnnotationQueue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueueBatchWrite))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.AnnotationQueueWrite>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueueAnnotatorViewPublic))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueueAutomationPublic))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ConditionsPublic))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::Opik.AutomationFilterPublic>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.AutomationFilterPublic>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationFilterPublic))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueuePagePublic))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.AnnotationQueuePublic>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueuePublic))]
@@ -180,11 +178,7 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.AnnotationQueueReviewerPublic>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.FeedbackScoreAveragePublic>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.FeedbackScoreAveragePublic))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ConditionGroupPublic))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.ScoreConditionPublic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ScoreConditionPublic))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.ConditionGroupPublic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ScoreConditionPublicOperator), TypeInfoPropertyName = "ScoreConditionPublicOperator2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationFilterPublicOperator), TypeInfoPropertyName = "AutomationFilterPublicOperator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ItemLockInfo))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.LocksResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Opik.ItemLockInfo>))]
@@ -372,6 +366,11 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.LogItemLevel), TypeInfoPropertyName = "LogItemLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.LogPage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.LogItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OnlineScoringStatus))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OnlineScoringStatusState), TypeInfoPropertyName = "OnlineScoringStatusState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OnlineScoringStatusReason), TypeInfoPropertyName = "OnlineScoringStatusReason2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OnlineScoringStatusList))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.OnlineScoringStatus>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationRuleEvaluatorUpdate))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationRuleEvaluatorUpdateTriggerScope), TypeInfoPropertyName = "AutomationRuleEvaluatorUpdateTriggerScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationRuleEvaluatorUpdateType), TypeInfoPropertyName = "AutomationRuleEvaluatorUpdateType2")]
@@ -509,6 +508,7 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.EvaluatorItemCompare))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ExecutionPolicyCompare))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.ExperimentItemCompare>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ExperimentItemCompare))]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -519,7 +519,6 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ExperimentItemCompare))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Opik.ExperimentRunSummaryCompare>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ExperimentRunSummaryCompare))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.EvaluatorItemCompareType), TypeInfoPropertyName = "EvaluatorItemCompareType2")]
@@ -819,6 +818,11 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProviderAuthConfigPublic))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProviderAuthConfigPublicSendAs), TypeInfoPropertyName = "ProviderAuthConfigPublicSendAs2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.CredentialPublic>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OpenRouterRegionResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OpenRouterRegionResponseRegion), TypeInfoPropertyName = "OpenRouterRegionResponseRegion2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.UnavailableDecisionModel>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.UnavailableDecisionModel))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.UnavailableDecisionModelRegion), TypeInfoPropertyName = "UnavailableDecisionModelRegion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.Credential))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProviderApiKey))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProviderApiKeyProvider), TypeInfoPropertyName = "ProviderApiKeyProvider2")]
@@ -1015,10 +1019,6 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OllieReport))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OllieReportStatus), TypeInfoPropertyName = "OllieReportStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OllieReportPage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.OllieReport>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.RetentionRulePublic))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.RetentionRulePublicLevel), TypeInfoPropertyName = "RetentionRulePublicLevel2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.RetentionRulePublicRetention), TypeInfoPropertyName = "RetentionRulePublicRetention2")]
     internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1029,6 +1029,10 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.OllieReport>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.RetentionRulePublic))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.RetentionRulePublicLevel), TypeInfoPropertyName = "RetentionRulePublicLevel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.RetentionRulePublicRetention), TypeInfoPropertyName = "RetentionRulePublicRetention2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.RetentionRuleWrite))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.RetentionRuleWriteRetention), TypeInfoPropertyName = "RetentionRuleWriteRetention2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.RetentionRulePagePublic))]
@@ -1225,12 +1229,12 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AlertPublicAlertType?), TypeInfoPropertyName = "NullableAlertPublicAlertType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.WebhookTestResultStatus?), TypeInfoPropertyName = "NullableWebhookTestResultStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueueScope?), TypeInfoPropertyName = "NullableAnnotationQueueScope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationFilterOperator?), TypeInfoPropertyName = "NullableAutomationFilterOperator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ScoreConditionOperator?), TypeInfoPropertyName = "NullableScoreConditionOperator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueueWriteScope?), TypeInfoPropertyName = "NullableAnnotationQueueWriteScope2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ScoreConditionWriteOperator?), TypeInfoPropertyName = "NullableScoreConditionWriteOperator2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationFilterWriteOperator?), TypeInfoPropertyName = "NullableAutomationFilterWriteOperator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueuePublicScope?), TypeInfoPropertyName = "NullableAnnotationQueuePublicScope2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ScoreConditionPublicOperator?), TypeInfoPropertyName = "NullableScoreConditionPublicOperator2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationFilterPublicOperator?), TypeInfoPropertyName = "NullableAutomationFilterPublicOperator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnnotationQueueItemPublicSource?), TypeInfoPropertyName = "NullableAnnotationQueueItemPublicSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AssertionResultBatchEntityType?), TypeInfoPropertyName = "NullableAssertionResultBatchEntityType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AssertionResultBatchItemStatus?), TypeInfoPropertyName = "NullableAssertionResultBatchItemStatus2")]
@@ -1274,6 +1278,8 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationRuleEvaluatorPublicAction?), TypeInfoPropertyName = "NullableAutomationRuleEvaluatorPublicAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationRuleEvaluatorPublicDiscriminatorType?), TypeInfoPropertyName = "NullableAutomationRuleEvaluatorPublicDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.LogItemLevel?), TypeInfoPropertyName = "NullableLogItemLevel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OnlineScoringStatusState?), TypeInfoPropertyName = "NullableOnlineScoringStatusState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OnlineScoringStatusReason?), TypeInfoPropertyName = "NullableOnlineScoringStatusReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationRuleEvaluatorUpdateTriggerScope?), TypeInfoPropertyName = "NullableAutomationRuleEvaluatorUpdateTriggerScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationRuleEvaluatorUpdateType?), TypeInfoPropertyName = "NullableAutomationRuleEvaluatorUpdateType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AutomationRuleEvaluatorUpdateAction?), TypeInfoPropertyName = "NullableAutomationRuleEvaluatorUpdateAction2")]
@@ -1375,6 +1381,8 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ToolsParamChatCompletions?), TypeInfoPropertyName = "NullableToolsParamChatCompletions2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProviderApiKeyPublicProvider?), TypeInfoPropertyName = "NullableProviderApiKeyPublicProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProviderAuthConfigPublicSendAs?), TypeInfoPropertyName = "NullableProviderAuthConfigPublicSendAs2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OpenRouterRegionResponseRegion?), TypeInfoPropertyName = "NullableOpenRouterRegionResponseRegion2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.UnavailableDecisionModelRegion?), TypeInfoPropertyName = "NullableUnavailableDecisionModelRegion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProviderApiKeyProvider?), TypeInfoPropertyName = "NullableProviderApiKeyProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProviderAuthConfigSendAs?), TypeInfoPropertyName = "NullableProviderAuthConfigSendAs2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProviderApiKeyWriteProvider?), TypeInfoPropertyName = "NullableProviderApiKeyWriteProvider2")]
@@ -1513,22 +1521,14 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AlertTriggerPublic>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AnnotationQueueReviewer>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.FeedbackScoreAverage>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.ScoreCondition>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.ConditionGroup>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.ScoreConditionWrite>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.ConditionGroupWrite>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Collections.Generic.List<global::Opik.AutomationFilter>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AutomationFilter>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Collections.Generic.List<global::Opik.AutomationFilterWrite>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AutomationFilterWrite>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AnnotationQueue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AnnotationQueueWrite>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AnnotationQueuePublic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AnnotationQueueReviewerPublic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.FeedbackScoreAveragePublic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.ScoreConditionPublic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.ConditionGroupPublic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AnnotationQueueItemPublic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AssertionResultBatchItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.Attachment>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.MultipartUploadPart>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.ProjectReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Collections.Generic.List<global::Opik.AutomationFilterPublic>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AutomationFilterPublic>))]
     internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1539,6 +1539,14 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AnnotationQueuePublic>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AnnotationQueueReviewerPublic>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.FeedbackScoreAveragePublic>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AnnotationQueueItemPublic>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.AssertionResultBatchItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.Attachment>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.MultipartUploadPart>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.ProjectReference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.TraceFilter>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.SpanFilter>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.TraceThreadFilter>))]
@@ -1560,6 +1568,7 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.LlmAsJudgeOutputSchemaPublic>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.LlmAsJudgeMessageContentPublic>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.LogItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.OnlineScoringStatus>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.ToolCall>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.ChatCompletionChoice>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<int>))]
@@ -1631,6 +1640,7 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.ValidationDescriptor>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.ProviderApiKeyPublic>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CredentialPublic>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.UnavailableDecisionModel>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.Credential>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CredentialWrite>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.Param>))]
@@ -1860,25 +1870,25 @@ namespace Opik
 
                     || typeToConvert == typeof(global::Opik.AnnotationQueueScope?)
 
-                    || typeToConvert == typeof(global::Opik.ScoreConditionOperator)
+                    || typeToConvert == typeof(global::Opik.AutomationFilterOperator)
 
-                    || typeToConvert == typeof(global::Opik.ScoreConditionOperator?)
+                    || typeToConvert == typeof(global::Opik.AutomationFilterOperator?)
 
                     || typeToConvert == typeof(global::Opik.AnnotationQueueWriteScope)
 
                     || typeToConvert == typeof(global::Opik.AnnotationQueueWriteScope?)
 
-                    || typeToConvert == typeof(global::Opik.ScoreConditionWriteOperator)
+                    || typeToConvert == typeof(global::Opik.AutomationFilterWriteOperator)
 
-                    || typeToConvert == typeof(global::Opik.ScoreConditionWriteOperator?)
+                    || typeToConvert == typeof(global::Opik.AutomationFilterWriteOperator?)
 
                     || typeToConvert == typeof(global::Opik.AnnotationQueuePublicScope)
 
                     || typeToConvert == typeof(global::Opik.AnnotationQueuePublicScope?)
 
-                    || typeToConvert == typeof(global::Opik.ScoreConditionPublicOperator)
+                    || typeToConvert == typeof(global::Opik.AutomationFilterPublicOperator)
 
-                    || typeToConvert == typeof(global::Opik.ScoreConditionPublicOperator?)
+                    || typeToConvert == typeof(global::Opik.AutomationFilterPublicOperator?)
 
                     || typeToConvert == typeof(global::Opik.AnnotationQueueItemPublicSource)
 
@@ -2047,6 +2057,14 @@ namespace Opik
                     || typeToConvert == typeof(global::Opik.LogItemLevel)
 
                     || typeToConvert == typeof(global::Opik.LogItemLevel?)
+
+                    || typeToConvert == typeof(global::Opik.OnlineScoringStatusState)
+
+                    || typeToConvert == typeof(global::Opik.OnlineScoringStatusState?)
+
+                    || typeToConvert == typeof(global::Opik.OnlineScoringStatusReason)
+
+                    || typeToConvert == typeof(global::Opik.OnlineScoringStatusReason?)
 
                     || typeToConvert == typeof(global::Opik.AutomationRuleEvaluatorUpdateTriggerScope)
 
@@ -2431,6 +2449,14 @@ namespace Opik
                     || typeToConvert == typeof(global::Opik.ProviderAuthConfigPublicSendAs)
 
                     || typeToConvert == typeof(global::Opik.ProviderAuthConfigPublicSendAs?)
+
+                    || typeToConvert == typeof(global::Opik.OpenRouterRegionResponseRegion)
+
+                    || typeToConvert == typeof(global::Opik.OpenRouterRegionResponseRegion?)
+
+                    || typeToConvert == typeof(global::Opik.UnavailableDecisionModelRegion)
+
+                    || typeToConvert == typeof(global::Opik.UnavailableDecisionModelRegion?)
 
                     || typeToConvert == typeof(global::Opik.ProviderApiKeyProvider)
 
@@ -3107,14 +3133,14 @@ namespace Opik
                     return new global::Opik.JsonConverters.AnnotationQueueScopeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Opik.ScoreConditionOperator))
+                if (typeToConvert == typeof(global::Opik.AutomationFilterOperator))
                 {
-                    return new global::Opik.JsonConverters.ScoreConditionOperatorJsonConverter();
+                    return new global::Opik.JsonConverters.AutomationFilterOperatorJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Opik.ScoreConditionOperator?))
+                if (typeToConvert == typeof(global::Opik.AutomationFilterOperator?))
                 {
-                    return new global::Opik.JsonConverters.ScoreConditionOperatorNullableJsonConverter();
+                    return new global::Opik.JsonConverters.AutomationFilterOperatorNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Opik.AnnotationQueueWriteScope))
@@ -3127,14 +3153,14 @@ namespace Opik
                     return new global::Opik.JsonConverters.AnnotationQueueWriteScopeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Opik.ScoreConditionWriteOperator))
+                if (typeToConvert == typeof(global::Opik.AutomationFilterWriteOperator))
                 {
-                    return new global::Opik.JsonConverters.ScoreConditionWriteOperatorJsonConverter();
+                    return new global::Opik.JsonConverters.AutomationFilterWriteOperatorJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Opik.ScoreConditionWriteOperator?))
+                if (typeToConvert == typeof(global::Opik.AutomationFilterWriteOperator?))
                 {
-                    return new global::Opik.JsonConverters.ScoreConditionWriteOperatorNullableJsonConverter();
+                    return new global::Opik.JsonConverters.AutomationFilterWriteOperatorNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Opik.AnnotationQueuePublicScope))
@@ -3147,14 +3173,14 @@ namespace Opik
                     return new global::Opik.JsonConverters.AnnotationQueuePublicScopeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Opik.ScoreConditionPublicOperator))
+                if (typeToConvert == typeof(global::Opik.AutomationFilterPublicOperator))
                 {
-                    return new global::Opik.JsonConverters.ScoreConditionPublicOperatorJsonConverter();
+                    return new global::Opik.JsonConverters.AutomationFilterPublicOperatorJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Opik.ScoreConditionPublicOperator?))
+                if (typeToConvert == typeof(global::Opik.AutomationFilterPublicOperator?))
                 {
-                    return new global::Opik.JsonConverters.ScoreConditionPublicOperatorNullableJsonConverter();
+                    return new global::Opik.JsonConverters.AutomationFilterPublicOperatorNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Opik.AnnotationQueueItemPublicSource))
@@ -3575,6 +3601,26 @@ namespace Opik
                 if (typeToConvert == typeof(global::Opik.LogItemLevel?))
                 {
                     return new global::Opik.JsonConverters.LogItemLevelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.OnlineScoringStatusState))
+                {
+                    return new global::Opik.JsonConverters.OnlineScoringStatusStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.OnlineScoringStatusState?))
+                {
+                    return new global::Opik.JsonConverters.OnlineScoringStatusStateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.OnlineScoringStatusReason))
+                {
+                    return new global::Opik.JsonConverters.OnlineScoringStatusReasonJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.OnlineScoringStatusReason?))
+                {
+                    return new global::Opik.JsonConverters.OnlineScoringStatusReasonNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Opik.AutomationRuleEvaluatorUpdateTriggerScope))
@@ -4535,6 +4581,26 @@ namespace Opik
                 if (typeToConvert == typeof(global::Opik.ProviderAuthConfigPublicSendAs?))
                 {
                     return new global::Opik.JsonConverters.ProviderAuthConfigPublicSendAsNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.OpenRouterRegionResponseRegion))
+                {
+                    return new global::Opik.JsonConverters.OpenRouterRegionResponseRegionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.OpenRouterRegionResponseRegion?))
+                {
+                    return new global::Opik.JsonConverters.OpenRouterRegionResponseRegionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.UnavailableDecisionModelRegion))
+                {
+                    return new global::Opik.JsonConverters.UnavailableDecisionModelRegionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.UnavailableDecisionModelRegion?))
+                {
+                    return new global::Opik.JsonConverters.UnavailableDecisionModelRegionNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Opik.ProviderApiKeyProvider))
