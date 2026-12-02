@@ -41,12 +41,14 @@ namespace Opik
         partial void PrepareGetEvaluatorLogsByIdArguments(
             global::System.Net.Http.HttpClient httpClient,
             ref global::System.Guid id,
-            ref int? size);
+            ref int? size,
+            ref global::System.Guid? traceId);
         partial void PrepareGetEvaluatorLogsByIdRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             global::System.Guid id,
-            int? size);
+            int? size,
+            global::System.Guid? traceId);
         partial void ProcessGetEvaluatorLogsByIdResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -64,18 +66,23 @@ namespace Opik
         /// <param name="size">
         /// Default Value: 1000
         /// </param>
+        /// <param name="traceId">
+        /// Only the logs about this trace
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Opik.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Opik.LogPage> GetEvaluatorLogsByIdAsync(
             global::System.Guid id,
             int? size = default,
+            global::System.Guid? traceId = default,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             var __response = await GetEvaluatorLogsByIdAsResponseAsync(
                 id: id,
                 size: size,
+                traceId: traceId,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
             ).ConfigureAwait(false);
@@ -90,12 +97,16 @@ namespace Opik
         /// <param name="size">
         /// Default Value: 1000
         /// </param>
+        /// <param name="traceId">
+        /// Only the logs about this trace
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Opik.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Opik.AutoSDKHttpResponse<global::Opik.LogPage>> GetEvaluatorLogsByIdAsResponseAsync(
             global::System.Guid id,
             int? size = default,
+            global::System.Guid? traceId = default,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -104,7 +115,8 @@ namespace Opik
             PrepareGetEvaluatorLogsByIdArguments(
                 httpClient: HttpClient,
                 id: ref id,
-                size: ref size);
+                size: ref size,
+                traceId: ref traceId);
 
 
             var __authorizations = global::Opik.EndPointSecurityResolver.ResolveAuthorizations(
@@ -136,6 +148,7 @@ namespace Opik
                                 defaultBaseUrl: "http://localhost:5173/api"));
                             __pathBuilder
                                 .AddOptionalParameter("size", size?.ToString())
+                                .AddOptionalParameter("trace_id", traceId?.ToString())
                                 ;
                             var __path = __pathBuilder.ToString();
                 __path = global::Opik.AutoSDKRequestOptionsSupport.AppendQueryParameters(
@@ -178,7 +191,8 @@ namespace Opik
                     httpClient: HttpClient,
                     httpRequestMessage: __httpRequest,
                     id: id,
-                    size: size);
+                    size: size,
+                    traceId: traceId);
 
                 return __httpRequest;
             }

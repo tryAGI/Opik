@@ -15,10 +15,10 @@ namespace Opik
         public bool? Enabled { get; set; }
 
         /// <summary>
-        ///
+        /// Items matching every filter of any one group are added. Filters are those of the traces and threads endpoints
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("conditions")]
-        public global::Opik.Conditions? Conditions { get; set; }
+        [global::System.Text.Json.Serialization.JsonPropertyName("filter_groups")]
+        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::Opik.AutomationFilter>>? FilterGroups { get; set; }
 
         /// <summary>
         ///
@@ -42,7 +42,9 @@ namespace Opik
         /// Initializes a new instance of the <see cref="AnnotationQueueAutomation" /> class.
         /// </summary>
         /// <param name="enabled"></param>
-        /// <param name="conditions"></param>
+        /// <param name="filterGroups">
+        /// Items matching every filter of any one group are added. Filters are those of the traces and threads endpoints
+        /// </param>
         /// <param name="maxItemsInQueue"></param>
         /// <param name="clearMaxItemsInQueue">
         /// When true, removes the item ceiling so automation adds without bound
@@ -52,12 +54,12 @@ namespace Opik
 #endif
         public AnnotationQueueAutomation(
             bool? enabled,
-            global::Opik.Conditions? conditions,
+            global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<global::Opik.AutomationFilter>>? filterGroups,
             int? maxItemsInQueue,
             bool? clearMaxItemsInQueue)
         {
             this.Enabled = enabled;
-            this.Conditions = conditions;
+            this.FilterGroups = filterGroups;
             this.MaxItemsInQueue = maxItemsInQueue;
             this.ClearMaxItemsInQueue = clearMaxItemsInQueue;
         }

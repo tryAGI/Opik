@@ -426,7 +426,7 @@ namespace Opik
                                         h => h.Key,
                                         h => h.Value));
                             }
-                            // Too many queries; retry after the Retry-After delay
+                            // Too many queries, or too many running at once in this workspace; retry after the Retry-After delay
                             if ((int)__response.StatusCode == 429)
                             {
                                 string? __content_429 = null;
