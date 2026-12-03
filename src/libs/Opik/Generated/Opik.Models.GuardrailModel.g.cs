@@ -23,11 +23,17 @@ namespace Opik
         public required string Name { get; set; }
 
         /// <summary>
-        /// What the model flags: the question its adapter is trained and served on
+        /// A note for people on what the model is for; the classifier never sees it
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("description")]
+        public string? Description { get; set; }
+
+        /// <summary>
+        /// A new config, replacing the current one whole; it applies from the next check, with no retrain
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("config")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required string Description { get; set; }
+        public required global::Opik.GuardrailModelConfig Config { get; set; }
 
         /// <summary>
         ///
@@ -81,8 +87,11 @@ namespace Opik
         /// <param name="name">
         /// Unique in the workspace, ignoring case; never changes
         /// </param>
+        /// <param name="config">
+        /// A new config, replacing the current one whole; it applies from the next check, with no retrain
+        /// </param>
         /// <param name="description">
-        /// What the model flags: the question its adapter is trained and served on
+        /// A note for people on what the model is for; the classifier never sees it
         /// </param>
         /// <param name="servingRun"></param>
         /// <param name="latestRun"></param>
@@ -106,7 +115,8 @@ namespace Opik
 #endif
         public GuardrailModel(
             string name,
-            string description,
+            global::Opik.GuardrailModelConfig config,
+            string? description,
             global::Opik.GuardrailTrainingRun? servingRun,
             global::Opik.GuardrailTrainingRun? latestRun,
             global::System.Guid id = default!,
@@ -117,7 +127,8 @@ namespace Opik
         {
             this.Id = id;
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
-            this.Description = description ?? throw new global::System.ArgumentNullException(nameof(description));
+            this.Description = description;
+            this.Config = config ?? throw new global::System.ArgumentNullException(nameof(config));
             this.ServingRun = servingRun;
             this.LatestRun = latestRun;
             this.CreatedAt = createdAt;

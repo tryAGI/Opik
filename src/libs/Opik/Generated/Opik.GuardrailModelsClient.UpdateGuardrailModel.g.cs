@@ -53,7 +53,7 @@ namespace Opik
 
         /// <summary>
         /// Update guardrail model<br/>
-        /// Update a guardrail model's description; its name never changes
+        /// Update a guardrail model's description, its config or both; what is absent stays as it is, a blank description removes it, and the name never changes. A new config applies from the next check, with no retrain
         /// </summary>
         /// <param name="id"></param>
         /// <param name="request"></param>
@@ -77,7 +77,7 @@ namespace Opik
         }
         /// <summary>
         /// Update guardrail model<br/>
-        /// Update a guardrail model's description; its name never changes
+        /// Update a guardrail model's description, its config or both; what is absent stays as it is, a blank description removes it, and the name never changes. A new config applies from the next check, with no retrain
         /// </summary>
         /// <param name="id"></param>
         /// <param name="request"></param>
@@ -584,22 +584,29 @@ namespace Opik
         }
         /// <summary>
         /// Update guardrail model<br/>
-        /// Update a guardrail model's description; its name never changes
+        /// Update a guardrail model's description, its config or both; what is absent stays as it is, a blank description removes it, and the name never changes. A new config applies from the next check, with no retrain
         /// </summary>
         /// <param name="id"></param>
-        /// <param name="description"></param>
+        /// <param name="description">
+        /// A new note for people; a blank one removes the note
+        /// </param>
+        /// <param name="config">
+        /// A new config, replacing the current one whole; it applies from the next check, with no retrain
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
         public async global::System.Threading.Tasks.Task UpdateGuardrailModelAsync(
             global::System.Guid id,
-            string description,
+            string? description = default,
+            global::Opik.GuardrailModelConfig? config = default,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             var __request = new global::Opik.GuardrailModelUpdate
             {
                 Description = description,
+                Config = config,
             };
 
             await UpdateGuardrailModelAsync(

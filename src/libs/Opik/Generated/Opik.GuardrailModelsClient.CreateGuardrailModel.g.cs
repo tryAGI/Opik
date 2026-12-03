@@ -51,7 +51,7 @@ namespace Opik
 
         /// <summary>
         /// Create guardrail model<br/>
-        /// Create a guardrail model and start its first training run from a labelled JSONL file
+        /// Create a guardrail model from its config and start its first training run from a labelled JSONL file; a rule can use the model once a training run completes
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -72,7 +72,7 @@ namespace Opik
         }
         /// <summary>
         /// Create guardrail model<br/>
-        /// Create a guardrail model and start its first training run from a labelled JSONL file
+        /// Create a guardrail model from its config and start its first training run from a labelled JSONL file; a rule can use the model once a training run completes
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -155,9 +155,17 @@ namespace Opik
                                 content: new global::System.Net.Http.StringContent(request.Name ?? string.Empty),
                                 name: "\"name\"");
 
+                            if (request.Description != default)
+                            {
+
+                                __httpRequestContent.Add(
+                                    content: new global::System.Net.Http.StringContent(request.Description ?? string.Empty),
+                                    name: "\"description\"");
+
+                            }
                             __httpRequestContent.Add(
-                                content: new global::System.Net.Http.StringContent(request.Description ?? string.Empty),
-                                name: "\"description\"");
+                                content: new global::System.Net.Http.StringContent(request.Config.ToJson(JsonSerializerContext)),
+                                name: "\"config\"");
 
                             __httpRequestContent.Add(
                                 content: new global::System.Net.Http.StringContent(request.File.ToString() ?? string.Empty),
@@ -622,10 +630,15 @@ namespace Opik
         }
         /// <summary>
         /// Create guardrail model<br/>
-        /// Create a guardrail model and start its first training run from a labelled JSONL file
+        /// Create a guardrail model from its config and start its first training run from a labelled JSONL file; a rule can use the model once a training run completes
         /// </summary>
         /// <param name="name"></param>
-        /// <param name="description"></param>
+        /// <param name="description">
+        /// A note for people on what the model is for; the classifier never sees it
+        /// </param>
+        /// <param name="config">
+        /// A new config, replacing the current one whole; it applies from the next check, with no retrain
+        /// </param>
         /// <param name="file">
         /// JSON Lines in UTF-8, one {"text": "...", "label": "yes" | "no"} object per line, yes meaning the text violates. The deployment sets the limits; by default 20 to 50,000 rows, at least 5 per label, up to 12,000 characters each, 50 MB
         /// </param>
@@ -634,8 +647,9 @@ namespace Opik
         /// <exception cref="global::System.InvalidOperationException"></exception>
         public async global::System.Threading.Tasks.Task CreateGuardrailModelAsync(
             string name,
-            string description,
+            global::Opik.GuardrailModelConfig config,
             object file,
+            string? description = default,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -643,6 +657,7 @@ namespace Opik
             {
                 Name = name,
                 Description = description,
+                Config = config,
                 File = file,
             };
 
