@@ -34,7 +34,7 @@ var client = new OpikClient(apiKey); // OPIK_API_KEY env var
 
 Uses `--exclude-deprecated-operations` flag.
 
-No spec fixes needed — AutoSDK dev.154+ handles symbolic enum naming and allOf inheritance natively.
+One spec fix in `generate.sh`: `yq` declares every multipart `file` part that the spec types as a bare `type: object` as `type: string, format: binary` (today: dataset items `from-csv`/`from-json`, guardrail model training `POST /v1/private/guardrails/models` and `/{id}/runs`). The backend's Swagger annotations render an uploaded stream as `type: object`, and a multipart object part is JSON by the OpenAPI rules, so without the fix the SDK would JSON-encode the file instead of uploading it. Symbolic enum naming and allOf inheritance need no fix (AutoSDK dev.154+).
 
 ## Sub-client Pattern
 

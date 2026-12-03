@@ -4562,83 +4562,83 @@ namespace Opik
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CreateDatasetItemsFromJsonRequest? Type1131 { get; set; }
+        public byte[]? Type1131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CreateDatasetItemsFromJsonRequestFormat? Type1132 { get; set; }
+        public global::Opik.CreateDatasetItemsFromJsonRequest? Type1132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CreateGuardrailModelRequest? Type1133 { get; set; }
+        public global::Opik.CreateDatasetItemsFromJsonRequestFormat? Type1133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.RetrainGuardrailModelRequest? Type1134 { get; set; }
+        public global::Opik.CreateGuardrailModelRequest? Type1134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.LocalRunnerLogEntry>? Type1135 { get; set; }
+        public global::Opik.RetrainGuardrailModelRequest? Type1135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindAgentInsightsIssuesStatus? Type1136 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.LocalRunnerLogEntry>? Type1136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindAgentInsightsIssuesSeverity? Type1137 { get; set; }
+        public global::Opik.FindAgentInsightsIssuesStatus? Type1137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.GetWebhookExamplesAlertType? Type1138 { get; set; }
+        public global::Opik.FindAgentInsightsIssuesSeverity? Type1138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.AttachmentListEntityType? Type1139 { get; set; }
+        public global::Opik.GetWebhookExamplesAlertType? Type1139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.DownloadAttachmentEntityType? Type1140 { get; set; }
+        public global::Opik.AttachmentListEntityType? Type1140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.UploadAttachmentEntityType? Type1141 { get; set; }
+        public global::Opik.DownloadAttachmentEntityType? Type1141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindFeedbackDefinitionsType? Type1142 { get; set; }
+        public global::Opik.UploadAttachmentEntityType? Type1142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindGuardrailModelsLatestRunStatus? Type1143 { get; set; }
+        public global::Opik.FindFeedbackDefinitionsType? Type1143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindGuardrailPoliciesExecutionScope? Type1144 { get; set; }
+        public global::Opik.FindGuardrailModelsLatestRunStatus? Type1144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ListRunnersStatus? Type1145 { get; set; }
+        public global::Opik.FindGuardrailPoliciesExecutionScope? Type1145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindReportFailuresType? Type1146 { get; set; }
+        public global::Opik.ListRunnersStatus? Type1146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.GetSpansByProjectType? Type1147 { get; set; }
+        public global::Opik.FindReportFailuresType? Type1147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindFeedbackScoreNames1Type? Type1148 { get; set; }
+        public global::Opik.GetSpansByProjectType? Type1148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.GetSpanStatsType? Type1149 { get; set; }
+        public global::Opik.FindFeedbackScoreNames1Type? Type1149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public byte[]? Type1150 { get; set; }
+        public global::Opik.GetSpanStatsType? Type1150 { get; set; }
         /// <summary>
         ///
         /// </summary>

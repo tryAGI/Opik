@@ -13,7 +13,14 @@ namespace Opik
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("file")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required object File { get; set; }
+        public required byte[] File { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("filename")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string Filename { get; set; }
 
         /// <summary>
         ///
@@ -40,17 +47,20 @@ namespace Opik
         /// Initializes a new instance of the <see cref="CreateDatasetItemsFromJsonRequest" /> class.
         /// </summary>
         /// <param name="file"></param>
+        /// <param name="filename"></param>
         /// <param name="datasetId"></param>
         /// <param name="format"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CreateDatasetItemsFromJsonRequest(
-            object file,
+            byte[] file,
+            string filename,
             global::System.Guid datasetId,
             global::Opik.CreateDatasetItemsFromJsonRequestFormat format)
         {
             this.File = file ?? throw new global::System.ArgumentNullException(nameof(file));
+            this.Filename = filename ?? throw new global::System.ArgumentNullException(nameof(filename));
             this.DatasetId = datasetId;
             this.Format = format;
         }
