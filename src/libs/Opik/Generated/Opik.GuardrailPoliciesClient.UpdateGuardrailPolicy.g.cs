@@ -391,7 +391,7 @@ namespace Opik
                                         h => h.Key,
                                         h => h.Value));
                             }
-                            // The caller lacks the workspace settings permission, or guardrails are not enabled for this deployment or the workspace's organization
+                            // The caller lacks the guardrail policy update permission, or guardrails are not enabled for this deployment or the workspace's organization
                             if ((int)__response.StatusCode == 403)
                             {
                                 string? __content_403 = null;
