@@ -219,6 +219,11 @@ namespace Opik
         public McpOAuthClient McpOAuth { get; }
 
         /// <summary>
+        /// Custom model prices of the workspace's organization.
+        /// </summary>
+        public ModelPricesClient ModelPrices { get; }
+
+        /// <summary>
         /// Ollama provider configuration endpoints with OpenAI-compatible API support.
         /// </summary>
         public OllamaClient Ollama { get; }

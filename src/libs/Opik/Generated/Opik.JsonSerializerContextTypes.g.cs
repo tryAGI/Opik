@@ -3458,1255 +3458,1351 @@ namespace Opik
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OllamaModel? Type855 { get; set; }
+        public global::Opik.CustomModelPriceAliasOf? Type855 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OllamaInstanceBaseUrlRequest? Type856 { get; set; }
+        public global::Opik.CustomModelPriceList? Type856 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OllamaConnectionTestResponse? Type857 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceRow>? Type857 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.Optimization? Type858 { get; set; }
+        public global::Opik.CustomModelPriceRow? Type858 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OptimizationStatus? Type859 { get; set; }
+        public global::Opik.CustomModelPriceRowKind? Type859 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OptimizationStudioConfig? Type860 { get; set; }
+        public global::Opik.CustomModelPriceHistoryEntry? Type860 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioPrompt? Type861 { get; set; }
+        public global::Opik.CustomModelPriceHistoryEntryAction? Type861 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioLlmModel? Type862 { get; set; }
+        public global::Opik.CustomModelPriceHistoryPage? Type862 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioEvaluation? Type863 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceHistoryEntry>? Type863 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioOptimizer? Type864 { get; set; }
+        public global::Opik.CustomModelPriceChange? Type864 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.StudioMetric>? Type865 { get; set; }
+        public global::Opik.CustomModelPriceReplaceResult? Type865 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioMetric? Type866 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceChange>? Type866 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioMessage? Type867 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.Problem>? Type867 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.StudioMessage>? Type868 { get; set; }
+        public global::Opik.Problem? Type868 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ErrorInfoWrite? Type869 { get; set; }
+        public global::Opik.ProblemCode? Type869 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OptimizationStudioConfigWrite? Type870 { get; set; }
+        public global::Opik.CustomModelPriceProblems? Type870 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioPromptWrite? Type871 { get; set; }
+        public global::Opik.CustomModelPriceReplace? Type871 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioLlmModelWrite? Type872 { get; set; }
+        public global::Opik.CustomModelPriceLine? Type872 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioEvaluationWrite? Type873 { get; set; }
+        public global::Opik.CustomModelPriceLineSource? Type873 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioOptimizerWrite? Type874 { get; set; }
+        public global::Opik.CustomModelPriceMatch? Type874 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OptimizationWrite? Type875 { get; set; }
+        public global::Opik.CustomModelPriceResolution? Type875 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OptimizationWriteStatus? Type876 { get; set; }
+        public global::Opik.CustomModelPriceResolutionCostSource? Type876 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.StudioMetricWrite>? Type877 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceLine>? Type877 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioMetricWrite? Type878 { get; set; }
+        public global::Opik.CustomModelPriceResolveRequest? Type878 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioMessageWrite? Type879 { get; set; }
+        public global::Opik.OllamaModel? Type879 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.StudioMessageWrite>? Type880 { get; set; }
+        public global::Opik.OllamaInstanceBaseUrlRequest? Type880 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ErrorInfoPublic? Type881 { get; set; }
+        public global::Opik.OllamaConnectionTestResponse? Type881 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OptimizationPagePublic? Type882 { get; set; }
+        public global::Opik.Optimization? Type882 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.OptimizationPublic>? Type883 { get; set; }
+        public global::Opik.OptimizationStatus? Type883 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OptimizationPublic? Type884 { get; set; }
+        public global::Opik.OptimizationStudioConfig? Type884 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OptimizationStudioConfigPublic? Type885 { get; set; }
+        public global::Opik.StudioPrompt? Type885 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioPromptPublic? Type886 { get; set; }
+        public global::Opik.StudioLlmModel? Type886 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioLlmModelPublic? Type887 { get; set; }
+        public global::Opik.StudioEvaluation? Type887 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioEvaluationPublic? Type888 { get; set; }
+        public global::Opik.StudioOptimizer? Type888 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioOptimizerPublic? Type889 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.StudioMetric>? Type889 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OptimizationPublicStatus? Type890 { get; set; }
+        public global::Opik.StudioMetric? Type890 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.StudioMetricPublic>? Type891 { get; set; }
+        public global::Opik.StudioMessage? Type891 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioMetricPublic? Type892 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.StudioMessage>? Type892 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.StudioMessagePublic? Type893 { get; set; }
+        public global::Opik.ErrorInfoWrite? Type893 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.StudioMessagePublic>? Type894 { get; set; }
+        public global::Opik.OptimizationStudioConfigWrite? Type894 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OptimizationStudioLog? Type895 { get; set; }
+        public global::Opik.StudioPromptWrite? Type895 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OptimizationUpdate? Type896 { get; set; }
+        public global::Opik.StudioLlmModelWrite? Type896 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OptimizationUpdateStatus? Type897 { get; set; }
+        public global::Opik.StudioEvaluationWrite? Type897 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ActivateRequest? Type898 { get; set; }
+        public global::Opik.StudioOptimizerWrite? Type898 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CreateSessionResponse? Type899 { get; set; }
+        public global::Opik.OptimizationWrite? Type899 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CreateSessionRequest? Type900 { get; set; }
+        public global::Opik.OptimizationWriteStatus? Type900 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CreateSessionRequestType? Type901 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.StudioMetricWrite>? Type901 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptPagePublic? Type902 { get; set; }
+        public global::Opik.StudioMetricWrite? Type902 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.PromptPublic>? Type903 { get; set; }
+        public global::Opik.StudioMessageWrite? Type903 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptPublic? Type904 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.StudioMessageWrite>? Type904 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptPublicTemplateStructure? Type905 { get; set; }
+        public global::Opik.ErrorInfoPublic? Type905 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ErrorCountWithDeviation? Type906 { get; set; }
+        public global::Opik.OptimizationPagePublic? Type906 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.Project? Type907 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.OptimizationPublic>? Type907 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectVisibility? Type908 { get; set; }
+        public global::Opik.OptimizationPublic? Type908 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectWrite? Type909 { get; set; }
+        public global::Opik.OptimizationStudioConfigPublic? Type909 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectWriteVisibility? Type910 { get; set; }
+        public global::Opik.StudioPromptPublic? Type910 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectPagePublic? Type911 { get; set; }
+        public global::Opik.StudioLlmModelPublic? Type911 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.ProjectPublic>? Type912 { get; set; }
+        public global::Opik.StudioEvaluationPublic? Type912 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectPublic? Type913 { get; set; }
+        public global::Opik.StudioOptimizerPublic? Type913 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectPublicVisibility? Type914 { get; set; }
+        public global::Opik.OptimizationPublicStatus? Type914 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FeedbackScoreNames? Type915 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.StudioMetricPublic>? Type915 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.ScoreName>? Type916 { get; set; }
+        public global::Opik.StudioMetricPublic? Type916 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ScoreName? Type917 { get; set; }
+        public global::Opik.StudioMessagePublic? Type917 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TokenUsageNames? Type918 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.StudioMessagePublic>? Type918 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.KpiCardResponse? Type919 { get; set; }
+        public global::Opik.OptimizationStudioLog? Type919 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.KpiMetric>? Type920 { get; set; }
+        public global::Opik.OptimizationUpdate? Type920 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.KpiMetric? Type921 { get; set; }
+        public global::Opik.OptimizationUpdateStatus? Type921 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.KpiMetricType? Type922 { get; set; }
+        public global::Opik.ActivateRequest? Type922 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.KpiCardRequest? Type923 { get; set; }
+        public global::Opik.CreateSessionResponse? Type923 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.KpiCardRequestEntityType? Type924 { get; set; }
+        public global::Opik.CreateSessionRequest? Type924 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.DataPointNumberPublic? Type925 { get; set; }
+        public global::Opik.CreateSessionRequestType? Type925 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectMetricResponsePublic? Type926 { get; set; }
+        public global::Opik.PromptPagePublic? Type926 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectMetricResponsePublicMetricType? Type927 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.PromptPublic>? Type927 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectMetricResponsePublicInterval? Type928 { get; set; }
+        public global::Opik.PromptPublic? Type928 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.ResultsNumberPublic>? Type929 { get; set; }
+        public global::Opik.PromptPublicTemplateStructure? Type929 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ResultsNumberPublic? Type930 { get; set; }
+        public global::Opik.ErrorCountWithDeviation? Type930 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.DataPointNumberPublic>? Type931 { get; set; }
+        public global::Opik.Project? Type931 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.BreakdownConfigPublic? Type932 { get; set; }
+        public global::Opik.ProjectVisibility? Type932 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.BreakdownConfigPublicField? Type933 { get; set; }
+        public global::Opik.ProjectWrite? Type933 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectMetricRequestPublic? Type934 { get; set; }
+        public global::Opik.ProjectWriteVisibility? Type934 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectMetricRequestPublicMetricType? Type935 { get; set; }
+        public global::Opik.ProjectPagePublic? Type935 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectMetricRequestPublicInterval? Type936 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.ProjectPublic>? Type936 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectStatsSummary? Type937 { get; set; }
+        public global::Opik.ProjectPublic? Type937 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.ProjectStatsSummaryItem>? Type938 { get; set; }
+        public global::Opik.ProjectPublicVisibility? Type938 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectStatsSummaryItem? Type939 { get; set; }
+        public global::Opik.FeedbackScoreNames? Type939 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ErrorCountWithDeviationDetailed? Type940 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.ScoreName>? Type940 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FeedbackScoreAverageDetailed? Type941 { get; set; }
+        public global::Opik.ScoreName? Type941 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PercentageValuesDetailed? Type942 { get; set; }
+        public global::Opik.TokenUsageNames? Type942 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectDetailed? Type943 { get; set; }
+        public global::Opik.KpiCardResponse? Type943 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectDetailedVisibility? Type944 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.KpiMetric>? Type944 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.FeedbackScoreAverageDetailed>? Type945 { get; set; }
+        public global::Opik.KpiMetric? Type945 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ErrorMessageDetailed? Type946 { get; set; }
+        public global::Opik.KpiMetricType? Type946 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectRetrieveDetailed? Type947 { get; set; }
+        public global::Opik.KpiCardRequest? Type947 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectUpdate? Type948 { get; set; }
+        public global::Opik.KpiCardRequestEntityType? Type948 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectUpdateVisibility? Type949 { get; set; }
+        public global::Opik.DataPointNumberPublic? Type949 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.Prompt? Type950 { get; set; }
+        public global::Opik.ProjectMetricResponsePublic? Type950 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptType? Type951 { get; set; }
+        public global::Opik.ProjectMetricResponsePublicMetricType? Type951 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptTemplateStructure? Type952 { get; set; }
+        public global::Opik.ProjectMetricResponsePublicInterval? Type952 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersion? Type953 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.ResultsNumberPublic>? Type953 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionType? Type954 { get; set; }
+        public global::Opik.ResultsNumberPublic? Type954 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionVersionType? Type955 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.DataPointNumberPublic>? Type955 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionTemplateStructure? Type956 { get; set; }
+        public global::Opik.BreakdownConfigPublic? Type956 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptWrite? Type957 { get; set; }
+        public global::Opik.BreakdownConfigPublicField? Type957 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptWriteType? Type958 { get; set; }
+        public global::Opik.ProjectMetricRequestPublic? Type958 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptWriteTemplateStructure? Type959 { get; set; }
+        public global::Opik.ProjectMetricRequestPublicMetricType? Type959 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.JsonNodeDetail? Type960 { get; set; }
+        public global::Opik.ProjectMetricRequestPublicInterval? Type960 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionDetail? Type961 { get; set; }
+        public global::Opik.ProjectStatsSummary? Type961 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionDetailType? Type962 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.ProjectStatsSummaryItem>? Type962 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionDetailVersionType? Type963 { get; set; }
+        public global::Opik.ProjectStatsSummaryItem? Type963 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionDetailTemplateStructure? Type964 { get; set; }
+        public global::Opik.ErrorCountWithDeviationDetailed? Type964 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ErrorMessageDetail? Type965 { get; set; }
+        public global::Opik.FeedbackScoreAverageDetailed? Type965 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CreatePromptVersionDetail? Type966 { get; set; }
+        public global::Opik.PercentageValuesDetailed? Type966 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CreatePromptVersionDetailTemplateStructure? Type967 { get; set; }
+        public global::Opik.ProjectDetailed? Type967 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptDetail? Type968 { get; set; }
+        public global::Opik.ProjectDetailedVisibility? Type968 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptDetailTemplateStructure? Type969 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.FeedbackScoreAverageDetailed>? Type969 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionPagePublic? Type970 { get; set; }
+        public global::Opik.ErrorMessageDetailed? Type970 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.PromptVersionPublic>? Type971 { get; set; }
+        public global::Opik.ProjectRetrieveDetailed? Type971 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionPublic? Type972 { get; set; }
+        public global::Opik.ProjectUpdate? Type972 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionPublicType? Type973 { get; set; }
+        public global::Opik.ProjectUpdateVisibility? Type973 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionPublicVersionType? Type974 { get; set; }
+        public global::Opik.Prompt? Type974 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionPublicTemplateStructure? Type975 { get; set; }
+        public global::Opik.PromptType? Type975 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionCommitsRequestPublic? Type976 { get; set; }
+        public global::Opik.PromptTemplateStructure? Type976 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionRetrieveDetail? Type977 { get; set; }
+        public global::Opik.PromptVersion? Type977 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionIdsRequestDetail? Type978 { get; set; }
+        public global::Opik.PromptVersionType? Type978 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionEnvironmentUpdate? Type979 { get; set; }
+        public global::Opik.PromptVersionVersionType? Type979 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptUpdatable? Type980 { get; set; }
+        public global::Opik.PromptVersionTemplateStructure? Type980 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionBatchUpdate? Type981 { get; set; }
+        public global::Opik.PromptWrite? Type981 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.PromptVersionUpdate? Type982 { get; set; }
+        public global::Opik.PromptWriteType? Type982 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.RecentActivityItemPublic? Type983 { get; set; }
+        public global::Opik.PromptWriteTemplateStructure? Type983 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.RecentActivityItemPublicType? Type984 { get; set; }
+        public global::Opik.JsonNodeDetail? Type984 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.RecentActivityPagePublic? Type985 { get; set; }
+        public global::Opik.PromptVersionDetail? Type985 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.RecentActivityItemPublic>? Type986 { get; set; }
+        public global::Opik.PromptVersionDetailType? Type986 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ReportFailure? Type987 { get; set; }
+        public global::Opik.PromptVersionDetailVersionType? Type987 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ReportFailureType? Type988 { get; set; }
+        public global::Opik.PromptVersionDetailTemplateStructure? Type988 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ReportFailurePage? Type989 { get; set; }
+        public global::Opik.ErrorMessageDetail? Type989 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.ReportFailure>? Type990 { get; set; }
+        public global::Opik.CreatePromptVersionDetail? Type990 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ReportCompleteRequest? Type991 { get; set; }
+        public global::Opik.CreatePromptVersionDetailTemplateStructure? Type991 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ReportCompleteRequestStatus? Type992 { get; set; }
+        public global::Opik.PromptDetail? Type992 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.GenerateReportResponse? Type993 { get; set; }
+        public global::Opik.PromptDetailTemplateStructure? Type993 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ReportPreference? Type994 { get; set; }
+        public global::Opik.PromptVersionPagePublic? Type994 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OllieReport? Type995 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.PromptVersionPublic>? Type995 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OllieReportStatus? Type996 { get; set; }
+        public global::Opik.PromptVersionPublic? Type996 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OllieReportPage? Type997 { get; set; }
+        public global::Opik.PromptVersionPublicType? Type997 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.OllieReport>? Type998 { get; set; }
+        public global::Opik.PromptVersionPublicVersionType? Type998 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.RetentionRulePublic? Type999 { get; set; }
+        public global::Opik.PromptVersionPublicTemplateStructure? Type999 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.RetentionRulePublicLevel? Type1000 { get; set; }
+        public global::Opik.PromptVersionCommitsRequestPublic? Type1000 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.RetentionRulePublicRetention? Type1001 { get; set; }
+        public global::Opik.PromptVersionRetrieveDetail? Type1001 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.RetentionRuleWrite? Type1002 { get; set; }
+        public global::Opik.PromptVersionIdsRequestDetail? Type1002 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.RetentionRuleWriteRetention? Type1003 { get; set; }
+        public global::Opik.PromptVersionEnvironmentUpdate? Type1003 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.RetentionRulePagePublic? Type1004 { get; set; }
+        public global::Opik.PromptUpdatable? Type1004 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.RetentionRulePublic>? Type1005 { get; set; }
+        public global::Opik.PromptVersionBatchUpdate? Type1005 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ServiceTogglesConfig? Type1006 { get; set; }
+        public global::Opik.PromptVersionUpdate? Type1006 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanBatchUpdate? Type1007 { get; set; }
+        public global::Opik.RecentActivityItemPublic? Type1007 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanUpdate? Type1008 { get; set; }
+        public global::Opik.RecentActivityItemPublicType? Type1008 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanUpdateType? Type1009 { get; set; }
+        public global::Opik.RecentActivityPagePublic? Type1009 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanUpdateSource? Type1010 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.RecentActivityItemPublic>? Type1010 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanWrite? Type1011 { get; set; }
+        public global::Opik.ReportFailure? Type1011 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanWriteType? Type1012 { get; set; }
+        public global::Opik.ReportFailureType? Type1012 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanWriteSource? Type1013 { get; set; }
+        public global::Opik.ReportFailurePage? Type1013 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanBatch? Type1014 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.ReportFailure>? Type1014 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanBatchWrite? Type1015 { get; set; }
+        public global::Opik.ReportCompleteRequest? Type1015 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.SpanWrite>? Type1016 { get; set; }
+        public global::Opik.ReportCompleteRequestStatus? Type1016 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.DeleteFeedbackScore? Type1017 { get; set; }
+        public global::Opik.GenerateReportResponse? Type1017 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FeedbackScorePublic? Type1018 { get; set; }
+        public global::Opik.ReportPreference? Type1018 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FeedbackScorePublicSource? Type1019 { get; set; }
+        public global::Opik.OllieReport? Type1019 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Opik.ValueEntryPublic>? Type1020 { get; set; }
+        public global::Opik.OllieReportStatus? Type1020 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ValueEntryPublic? Type1021 { get; set; }
+        public global::Opik.OllieReportPage? Type1021 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanPublic? Type1022 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.OllieReport>? Type1022 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanPublicType? Type1023 { get; set; }
+        public global::Opik.RetentionRulePublic? Type1023 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.FeedbackScorePublic>? Type1024 { get; set; }
+        public global::Opik.RetentionRulePublicLevel? Type1024 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanPublicSource? Type1025 { get; set; }
+        public global::Opik.RetentionRulePublicRetention? Type1025 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ValueEntryPublicSource? Type1026 { get; set; }
+        public global::Opik.RetentionRuleWrite? Type1026 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanPagePublic? Type1027 { get; set; }
+        public global::Opik.RetentionRuleWriteRetention? Type1027 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.SpanPublic>? Type1028 { get; set; }
+        public global::Opik.RetentionRulePagePublic? Type1028 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FeedbackScoreBatch? Type1029 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.RetentionRulePublic>? Type1029 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.FeedbackScoreBatchItem>? Type1030 { get; set; }
+        public global::Opik.ServiceTogglesConfig? Type1030 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FeedbackScoreBatchItem? Type1031 { get; set; }
+        public global::Opik.SpanBatchUpdate? Type1031 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FeedbackScoreBatchItemSource? Type1032 { get; set; }
+        public global::Opik.SpanUpdate? Type1032 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanSearchStreamRequestPublic? Type1033 { get; set; }
+        public global::Opik.SpanUpdateType? Type1033 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanSearchStreamRequestPublicType? Type1034 { get; set; }
+        public global::Opik.SpanUpdateSource? Type1034 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.SpanSearchStreamRequestPublicExcludeItem>? Type1035 { get; set; }
+        public global::Opik.SpanWrite? Type1035 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.SpanSearchStreamRequestPublicExcludeItem? Type1036 { get; set; }
+        public global::Opik.SpanWriteType? Type1036 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ExistenceResponse? Type1037 { get; set; }
+        public global::Opik.SpanWriteSource? Type1037 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.Attempt? Type1038 { get; set; }
+        public global::Opik.SpanBatch? Type1038 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.AttemptStatus? Type1039 { get; set; }
+        public global::Opik.SpanBatchWrite? Type1039 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.DayCount? Type1040 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.SpanWrite>? Type1040 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.OtherStats? Type1041 { get; set; }
+        public global::Opik.DeleteFeedbackScore? Type1041 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.DayCount>? Type1042 { get; set; }
+        public global::Opik.FeedbackScorePublic? Type1042 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectTopics? Type1043 { get; set; }
+        public global::Opik.FeedbackScorePublicSource? Type1043 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ProjectTopicsStatus? Type1044 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Opik.ValueEntryPublic>? Type1044 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.TopicStats>? Type1045 { get; set; }
+        public global::Opik.ValueEntryPublic? Type1045 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TopicStats? Type1046 { get; set; }
+        public global::Opik.SpanPublic? Type1046 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceBatchUpdate? Type1047 { get; set; }
+        public global::Opik.SpanPublicType? Type1047 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceUpdate? Type1048 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.FeedbackScorePublic>? Type1048 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceUpdateSource? Type1049 { get; set; }
+        public global::Opik.SpanPublicSource? Type1049 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceThreadBatchUpdate? Type1050 { get; set; }
+        public global::Opik.ValueEntryPublicSource? Type1050 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceThreadUpdate? Type1051 { get; set; }
+        public global::Opik.SpanPagePublic? Type1051 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceThreadBatchIdentifier? Type1052 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.SpanPublic>? Type1052 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceWrite? Type1053 { get; set; }
+        public global::Opik.FeedbackScoreBatch? Type1053 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceWriteSource? Type1054 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.FeedbackScoreBatchItem>? Type1054 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceBatch? Type1055 { get; set; }
+        public global::Opik.FeedbackScoreBatchItem? Type1055 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.Trace>? Type1056 { get; set; }
+        public global::Opik.FeedbackScoreBatchItemSource? Type1056 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceBatchWrite? Type1057 { get; set; }
+        public global::Opik.SpanSearchStreamRequestPublic? Type1057 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.TraceWrite>? Type1058 { get; set; }
+        public global::Opik.SpanSearchStreamRequestPublicType? Type1058 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.DeleteThreadFeedbackScores? Type1059 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.SpanSearchStreamRequestPublicExcludeItem>? Type1059 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.DeleteTraceThreads? Type1060 { get; set; }
+        public global::Opik.SpanSearchStreamRequestPublicExcludeItem? Type1060 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.BatchDeleteByProject? Type1061 { get; set; }
+        public global::Opik.ExistenceResponse? Type1061 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.AnnotationQueueReferencePublic? Type1062 { get; set; }
+        public global::Opik.Attempt? Type1062 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CheckPublic? Type1063 { get; set; }
+        public global::Opik.AttemptStatus? Type1063 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CheckPublicName? Type1064 { get; set; }
+        public global::Opik.DayCount? Type1064 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CheckPublicResult? Type1065 { get; set; }
+        public global::Opik.OtherStats? Type1065 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ExperimentItemReferencePublic? Type1066 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.DayCount>? Type1066 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.GuardrailsValidationPublic? Type1067 { get; set; }
+        public global::Opik.ProjectTopics? Type1067 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.CheckPublic>? Type1068 { get; set; }
+        public global::Opik.ProjectTopicsStatus? Type1068 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TracePublic? Type1069 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.TopicStats>? Type1069 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.GuardrailsValidationPublic>? Type1070 { get; set; }
+        public global::Opik.TopicStats? Type1070 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TracePublicVisibilityMode? Type1071 { get; set; }
+        public global::Opik.TraceBatchUpdate? Type1071 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.AnnotationQueueReferencePublic>? Type1072 { get; set; }
+        public global::Opik.TraceUpdate? Type1072 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TracePublicSource? Type1073 { get; set; }
+        public global::Opik.TraceUpdateSource? Type1073 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceThread? Type1074 { get; set; }
+        public global::Opik.TraceThreadBatchUpdate? Type1074 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceThreadStatus? Type1075 { get; set; }
+        public global::Opik.TraceThreadUpdate? Type1075 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceThreadIdentifier? Type1076 { get; set; }
+        public global::Opik.TraceThreadBatchIdentifier? Type1076 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceThreadPage? Type1077 { get; set; }
+        public global::Opik.TraceWrite? Type1077 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.TraceThread>? Type1078 { get; set; }
+        public global::Opik.TraceWriteSource? Type1078 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TracePagePublic? Type1079 { get; set; }
+        public global::Opik.TraceBatch? Type1079 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.TracePublic>? Type1080 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.Trace>? Type1080 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FeedbackScoreBatchItemThread? Type1081 { get; set; }
+        public global::Opik.TraceBatchWrite? Type1081 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FeedbackScoreBatchItemThreadSource? Type1082 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.TraceWrite>? Type1082 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FeedbackScoreBatchThread? Type1083 { get; set; }
+        public global::Opik.DeleteThreadFeedbackScores? Type1083 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.FeedbackScoreBatchItemThread>? Type1084 { get; set; }
+        public global::Opik.DeleteTraceThreads? Type1084 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceThreadSearchStreamRequest? Type1085 { get; set; }
+        public global::Opik.BatchDeleteByProject? Type1085 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceSearchStreamRequestPublic? Type1086 { get; set; }
+        public global::Opik.AnnotationQueueReferencePublic? Type1086 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.TraceSearchStreamRequestPublicExcludeItem>? Type1087 { get; set; }
+        public global::Opik.CheckPublic? Type1087 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TraceSearchStreamRequestPublicExcludeItem? Type1088 { get; set; }
+        public global::Opik.CheckPublicName? Type1088 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.View? Type1089 { get; set; }
+        public global::Opik.CheckPublicResult? Type1089 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewArea? Type1090 { get; set; }
+        public global::Opik.ExperimentItemReferencePublic? Type1090 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewVersion? Type1091 { get; set; }
+        public global::Opik.GuardrailsValidationPublic? Type1091 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewInput? Type1092 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.CheckPublic>? Type1092 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewInputKind? Type1093 { get; set; }
+        public global::Opik.TracePublic? Type1093 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewVersionAuthor? Type1094 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.GuardrailsValidationPublic>? Type1094 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewVersionType? Type1095 { get; set; }
+        public global::Opik.TracePublicVisibilityMode? Type1095 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Opik.ViewInput>? Type1096 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.AnnotationQueueReferencePublic>? Type1096 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewCreate? Type1097 { get; set; }
+        public global::Opik.TracePublicSource? Type1097 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewCreateArea? Type1098 { get; set; }
+        public global::Opik.TraceThread? Type1098 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewCreateAuthor? Type1099 { get; set; }
+        public global::Opik.TraceThreadStatus? Type1099 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewCreateType? Type1100 { get; set; }
+        public global::Opik.TraceThreadIdentifier? Type1100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewVersionCreate? Type1101 { get; set; }
+        public global::Opik.TraceThreadPage? Type1101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewVersionCreateAuthor? Type1102 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.TraceThread>? Type1102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewVersionCreateType? Type1103 { get; set; }
+        public global::Opik.TracePagePublic? Type1103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewVersionPage? Type1104 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.TracePublic>? Type1104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.ViewVersionSummary>? Type1105 { get; set; }
+        public global::Opik.FeedbackScoreBatchItemThread? Type1105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewVersionSummary? Type1106 { get; set; }
+        public global::Opik.FeedbackScoreBatchItemThreadSource? Type1106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewVersionSummaryAuthor? Type1107 { get; set; }
+        public global::Opik.FeedbackScoreBatchThread? Type1107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewCurrentVersion? Type1108 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.FeedbackScoreBatchItemThread>? Type1108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ViewUpdate? Type1109 { get; set; }
+        public global::Opik.TraceThreadSearchStreamRequest? Type1109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.WelcomeWizardTracking? Type1110 { get; set; }
+        public global::Opik.TraceSearchStreamRequestPublic? Type1110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.WelcomeWizardSubmission? Type1111 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.TraceSearchStreamRequestPublicExcludeItem>? Type1111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.Permission? Type1112 { get; set; }
+        public global::Opik.TraceSearchStreamRequestPublicExcludeItem? Type1112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.WorkspaceUserPermissions? Type1113 { get; set; }
+        public global::Opik.View? Type1113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.Permission>? Type1114 { get; set; }
+        public global::Opik.ViewArea? Type1114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.WorkspaceMetricsSummaryRequest? Type1115 { get; set; }
+        public global::Opik.ViewVersion? Type1115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.DataPointDouble? Type1116 { get; set; }
+        public global::Opik.ViewInput? Type1116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.WorkspaceMetricResponse? Type1117 { get; set; }
+        public global::Opik.ViewInputKind? Type1117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.Result>? Type1118 { get; set; }
+        public global::Opik.ViewVersionAuthor? Type1118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.WorkspaceMetricRequest? Type1119 { get; set; }
+        public global::Opik.ViewVersionType? Type1119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.WorkspaceConfiguration? Type1120 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Opik.ViewInput>? Type1120 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.BreakdownConfig? Type1121 { get; set; }
+        public global::Opik.ViewCreate? Type1121 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.BreakdownConfigField? Type1122 { get; set; }
+        public global::Opik.ViewCreateArea? Type1122 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.WorkspaceSpanMetricRequest? Type1123 { get; set; }
+        public global::Opik.ViewCreateAuthor? Type1123 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.WorkspaceSpanMetricRequestMetricType? Type1124 { get; set; }
+        public global::Opik.ViewCreateType? Type1124 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.WorkspaceSpanMetricRequestInterval? Type1125 { get; set; }
+        public global::Opik.ViewVersionCreate? Type1125 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.WorkspaceTokenUsageNamesRequest? Type1126 { get; set; }
+        public global::Opik.ViewVersionCreateAuthor? Type1126 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.WorkspaceMetricsSummaryResponse? Type1127 { get; set; }
+        public global::Opik.ViewVersionCreateType? Type1127 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.RevokeRequest? Type1128 { get; set; }
+        public global::Opik.ViewVersionPage? Type1128 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.TokenRequest? Type1129 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.ViewVersionSummary>? Type1129 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CreateDatasetItemsFromCsvRequest? Type1130 { get; set; }
+        public global::Opik.ViewVersionSummary? Type1130 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public byte[]? Type1131 { get; set; }
+        public global::Opik.ViewVersionSummaryAuthor? Type1131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CreateDatasetItemsFromJsonRequest? Type1132 { get; set; }
+        public global::Opik.ViewCurrentVersion? Type1132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CreateDatasetItemsFromJsonRequestFormat? Type1133 { get; set; }
+        public global::Opik.ViewUpdate? Type1133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.CreateGuardrailModelRequest? Type1134 { get; set; }
+        public global::Opik.WelcomeWizardTracking? Type1134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.RetrainGuardrailModelRequest? Type1135 { get; set; }
+        public global::Opik.WelcomeWizardSubmission? Type1135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.LocalRunnerLogEntry>? Type1136 { get; set; }
+        public global::Opik.Permission? Type1136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindAgentInsightsIssuesStatus? Type1137 { get; set; }
+        public global::Opik.WorkspaceUserPermissions? Type1137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindAgentInsightsIssuesSeverity? Type1138 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.Permission>? Type1138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.GetWebhookExamplesAlertType? Type1139 { get; set; }
+        public global::Opik.WorkspaceMetricsSummaryRequest? Type1139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.AttachmentListEntityType? Type1140 { get; set; }
+        public global::Opik.DataPointDouble? Type1140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.DownloadAttachmentEntityType? Type1141 { get; set; }
+        public global::Opik.WorkspaceMetricResponse? Type1141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.UploadAttachmentEntityType? Type1142 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.Result>? Type1142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindFeedbackDefinitionsType? Type1143 { get; set; }
+        public global::Opik.WorkspaceMetricRequest? Type1143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindGuardrailModelsLatestRunStatus? Type1144 { get; set; }
+        public global::Opik.WorkspaceConfiguration? Type1144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindGuardrailPoliciesExecutionScope? Type1145 { get; set; }
+        public global::Opik.BreakdownConfig? Type1145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.ListRunnersStatus? Type1146 { get; set; }
+        public global::Opik.BreakdownConfigField? Type1146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindReportFailuresType? Type1147 { get; set; }
+        public global::Opik.WorkspaceSpanMetricRequest? Type1147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.GetSpansByProjectType? Type1148 { get; set; }
+        public global::Opik.WorkspaceSpanMetricRequestMetricType? Type1148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.FindFeedbackScoreNames1Type? Type1149 { get; set; }
+        public global::Opik.WorkspaceSpanMetricRequestInterval? Type1149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.GetSpanStatsType? Type1150 { get; set; }
+        public global::Opik.WorkspaceTokenUsageNamesRequest? Type1150 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.ChatCompletionResponse, global::Opik.ErrorMessage>>? Type1151 { get; set; }
+        public global::Opik.WorkspaceMetricsSummaryResponse? Type1151 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.AnyOf<global::Opik.ChatCompletionResponse, global::Opik.ErrorMessage>? Type1152 { get; set; }
+        public global::Opik.RevokeRequest? Type1152 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.DatasetExportJobPublic>? Type1153 { get; set; }
+        public global::Opik.TokenRequest? Type1153 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.ExperimentItem, global::Opik.ErrorMessage>>? Type1154 { get; set; }
+        public global::Opik.CreateDatasetItemsFromCsvRequest? Type1154 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.AnyOf<global::Opik.ExperimentItem, global::Opik.ErrorMessage>? Type1155 { get; set; }
+        public byte[]? Type1155 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.DatasetItem, global::Opik.ErrorMessage>>? Type1156 { get; set; }
+        public global::Opik.CreateDatasetItemsFromJsonRequest? Type1156 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.AnyOf<global::Opik.DatasetItem, global::Opik.ErrorMessage>? Type1157 { get; set; }
+        public global::Opik.CreateDatasetItemsFromJsonRequestFormat? Type1157 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.ExperimentPublic, global::Opik.ErrorMessagePublic>>? Type1158 { get; set; }
+        public global::Opik.CreateGuardrailModelRequest? Type1158 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.AnyOf<global::Opik.ExperimentPublic, global::Opik.ErrorMessagePublic>? Type1159 { get; set; }
+        public global::Opik.RetrainGuardrailModelRequest? Type1159 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.OllamaModel>? Type1160 { get; set; }
+        public global::System.Collections.Generic.IList<global::Opik.LocalRunnerLogEntry>? Type1160 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.PromptVersionDetail>? Type1161 { get; set; }
+        public global::Opik.FindAgentInsightsIssuesStatus? Type1161 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.SpanPublic, global::Opik.ErrorMessagePublic>>? Type1162 { get; set; }
+        public global::Opik.FindAgentInsightsIssuesSeverity? Type1162 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.AnyOf<global::Opik.SpanPublic, global::Opik.ErrorMessagePublic>? Type1163 { get; set; }
+        public global::Opik.GetWebhookExamplesAlertType? Type1163 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.TraceThread, global::Opik.ErrorMessage>>? Type1164 { get; set; }
+        public global::Opik.AttachmentListEntityType? Type1164 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.AnyOf<global::Opik.TraceThread, global::Opik.ErrorMessage>? Type1165 { get; set; }
+        public global::Opik.DownloadAttachmentEntityType? Type1165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.TracePublic, global::Opik.ErrorMessagePublic>>? Type1166 { get; set; }
+        public global::Opik.UploadAttachmentEntityType? Type1166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Opik.AnyOf<global::Opik.TracePublic, global::Opik.ErrorMessagePublic>? Type1167 { get; set; }
+        public global::Opik.FindFeedbackDefinitionsType? Type1167 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.FindGuardrailModelsLatestRunStatus? Type1168 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.FindGuardrailPoliciesExecutionScope? Type1169 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.ListRunnersStatus? Type1170 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.FindReportFailuresType? Type1171 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.GetSpansByProjectType? Type1172 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.FindFeedbackScoreNames1Type? Type1173 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.GetSpanStatsType? Type1174 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.ChatCompletionResponse, global::Opik.ErrorMessage>>? Type1175 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.AnyOf<global::Opik.ChatCompletionResponse, global::Opik.ErrorMessage>? Type1176 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Opik.DatasetExportJobPublic>? Type1177 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.ExperimentItem, global::Opik.ErrorMessage>>? Type1178 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.AnyOf<global::Opik.ExperimentItem, global::Opik.ErrorMessage>? Type1179 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.DatasetItem, global::Opik.ErrorMessage>>? Type1180 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.AnyOf<global::Opik.DatasetItem, global::Opik.ErrorMessage>? Type1181 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.ExperimentPublic, global::Opik.ErrorMessagePublic>>? Type1182 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.AnyOf<global::Opik.ExperimentPublic, global::Opik.ErrorMessagePublic>? Type1183 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Opik.OllamaModel>? Type1184 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Opik.PromptVersionDetail>? Type1185 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.SpanPublic, global::Opik.ErrorMessagePublic>>? Type1186 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.AnyOf<global::Opik.SpanPublic, global::Opik.ErrorMessagePublic>? Type1187 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.TraceThread, global::Opik.ErrorMessage>>? Type1188 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.AnyOf<global::Opik.TraceThread, global::Opik.ErrorMessage>? Type1189 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Opik.AnyOf<global::Opik.TracePublic, global::Opik.ErrorMessagePublic>>? Type1190 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Opik.AnyOf<global::Opik.TracePublic, global::Opik.ErrorMessagePublic>? Type1191 { get; set; }
 
         /// <summary>
         ///
@@ -5287,202 +5383,222 @@ namespace Opik
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.StudioMetric>? ListType144 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.CustomModelPriceRow>? ListType144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.StudioMessage>? ListType145 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.CustomModelPriceHistoryEntry>? ListType145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.StudioMetricWrite>? ListType146 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.CustomModelPriceChange>? ListType146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.StudioMessageWrite>? ListType147 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.Problem>? ListType147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.OptimizationPublic>? ListType148 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.CustomModelPriceLine>? ListType148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.StudioMetricPublic>? ListType149 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.StudioMetric>? ListType149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.StudioMessagePublic>? ListType150 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.StudioMessage>? ListType150 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.PromptPublic>? ListType151 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.StudioMetricWrite>? ListType151 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.ProjectPublic>? ListType152 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.StudioMessageWrite>? ListType152 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.ScoreName>? ListType153 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.OptimizationPublic>? ListType153 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.KpiMetric>? ListType154 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.StudioMetricPublic>? ListType154 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.ResultsNumberPublic>? ListType155 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.StudioMessagePublic>? ListType155 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.DataPointNumberPublic>? ListType156 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.PromptPublic>? ListType156 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.ProjectStatsSummaryItem>? ListType157 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.ProjectPublic>? ListType157 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.FeedbackScoreAverageDetailed>? ListType158 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.ScoreName>? ListType158 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.PromptVersionPublic>? ListType159 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.KpiMetric>? ListType159 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.RecentActivityItemPublic>? ListType160 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.ResultsNumberPublic>? ListType160 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.ReportFailure>? ListType161 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.DataPointNumberPublic>? ListType161 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.OllieReport>? ListType162 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.ProjectStatsSummaryItem>? ListType162 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.RetentionRulePublic>? ListType163 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.FeedbackScoreAverageDetailed>? ListType163 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.SpanWrite>? ListType164 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.PromptVersionPublic>? ListType164 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.FeedbackScorePublic>? ListType165 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.RecentActivityItemPublic>? ListType165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.SpanPublic>? ListType166 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.ReportFailure>? ListType166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.FeedbackScoreBatchItem>? ListType167 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.OllieReport>? ListType167 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.SpanSearchStreamRequestPublicExcludeItem>? ListType168 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.RetentionRulePublic>? ListType168 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.DayCount>? ListType169 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.SpanWrite>? ListType169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.TopicStats>? ListType170 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.FeedbackScorePublic>? ListType170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.Trace>? ListType171 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.SpanPublic>? ListType171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.TraceWrite>? ListType172 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.FeedbackScoreBatchItem>? ListType172 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.CheckPublic>? ListType173 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.SpanSearchStreamRequestPublicExcludeItem>? ListType173 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.GuardrailsValidationPublic>? ListType174 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.DayCount>? ListType174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.AnnotationQueueReferencePublic>? ListType175 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.TopicStats>? ListType175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.TraceThread>? ListType176 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.Trace>? ListType176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.TracePublic>? ListType177 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.TraceWrite>? ListType177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.FeedbackScoreBatchItemThread>? ListType178 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.CheckPublic>? ListType178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.TraceSearchStreamRequestPublicExcludeItem>? ListType179 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.GuardrailsValidationPublic>? ListType179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.ViewVersionSummary>? ListType180 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.AnnotationQueueReferencePublic>? ListType180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.Permission>? ListType181 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.TraceThread>? ListType181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.Result>? ListType182 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.TracePublic>? ListType182 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.LocalRunnerLogEntry>? ListType183 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.FeedbackScoreBatchItemThread>? ListType183 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.ChatCompletionResponse, global::Opik.ErrorMessage>>? ListType184 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.TraceSearchStreamRequestPublicExcludeItem>? ListType184 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.DatasetExportJobPublic>? ListType185 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.ViewVersionSummary>? ListType185 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.ExperimentItem, global::Opik.ErrorMessage>>? ListType186 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.Permission>? ListType186 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.DatasetItem, global::Opik.ErrorMessage>>? ListType187 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.Result>? ListType187 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.ExperimentPublic, global::Opik.ErrorMessagePublic>>? ListType188 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.LocalRunnerLogEntry>? ListType188 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.OllamaModel>? ListType189 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.ChatCompletionResponse, global::Opik.ErrorMessage>>? ListType189 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.PromptVersionDetail>? ListType190 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.DatasetExportJobPublic>? ListType190 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.SpanPublic, global::Opik.ErrorMessagePublic>>? ListType191 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.ExperimentItem, global::Opik.ErrorMessage>>? ListType191 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.TraceThread, global::Opik.ErrorMessage>>? ListType192 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.DatasetItem, global::Opik.ErrorMessage>>? ListType192 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.TracePublic, global::Opik.ErrorMessagePublic>>? ListType193 { get; set; }
+        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.ExperimentPublic, global::Opik.ErrorMessagePublic>>? ListType193 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Opik.OllamaModel>? ListType194 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Opik.PromptVersionDetail>? ListType195 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.SpanPublic, global::Opik.ErrorMessagePublic>>? ListType196 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.TraceThread, global::Opik.ErrorMessage>>? ListType197 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Opik.AnyOf<global::Opik.TracePublic, global::Opik.ErrorMessagePublic>>? ListType198 { get; set; }
     }
 }

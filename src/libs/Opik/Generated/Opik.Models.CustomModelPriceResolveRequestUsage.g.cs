@@ -4,9 +4,9 @@
 namespace Opik
 {
     /// <summary>
-    /// JSON Lines in UTF-8, one {"text": "...", "label": "yes" | "no"} object per line, yes meaning the text violates. The deployment sets the limits; by default 20 to 50,000 rows, at least 5 per label, up to 12,000 characters each, 50 MB
+    /// A span's usage, with the keys an SDK sends; empty prices nothing
     /// </summary>
-    public sealed partial class CreateGuardrailModelRequestFile
+    public sealed partial class CustomModelPriceResolveRequestUsage
     {
 
         /// <summary>

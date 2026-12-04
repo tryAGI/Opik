@@ -333,6 +333,16 @@ namespace Opik
         };
 
         /// <summary>
+        /// Custom model prices of the workspace's organization.
+        /// </summary>
+        public ModelPricesClient ModelPrices => new ModelPricesClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
+        {
+            ReadResponseAsString = ReadResponseAsString,
+            JsonSerializerContextProvider = JsonSerializerContextProvider,
+            AutoSDKServerConfiguration = AutoSDKServerConfiguration,
+        };
+
+        /// <summary>
         /// Ollama provider configuration endpoints with OpenAI-compatible API support.
         /// </summary>
         public OllamaClient Ollama => new OllamaClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)

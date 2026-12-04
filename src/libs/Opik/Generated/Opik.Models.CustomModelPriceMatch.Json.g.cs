@@ -2,7 +2,7 @@
 
 namespace Opik
 {
-    public sealed partial class RetrainGuardrailModelRequestFile
+    public sealed partial class CustomModelPriceMatch
     {
         /// <summary>
         /// Serializes the current instance to a JSON string using the provided JsonSerializerContext.
@@ -47,20 +47,20 @@ namespace Opik
         /// <summary>
         /// Deserializes a JSON string using the provided JsonSerializerContext.
         /// </summary>
-        public static global::Opik.RetrainGuardrailModelRequestFile? FromJson(
+        public static global::Opik.CustomModelPriceMatch? FromJson(
             string json,
             global::System.Text.Json.Serialization.JsonSerializerContext jsonSerializerContext)
         {
             return global::System.Text.Json.JsonSerializer.Deserialize(
                 json,
-                typeof(global::Opik.RetrainGuardrailModelRequestFile),
-                jsonSerializerContext) as global::Opik.RetrainGuardrailModelRequestFile;
+                typeof(global::Opik.CustomModelPriceMatch),
+                jsonSerializerContext) as global::Opik.CustomModelPriceMatch;
         }
 
         /// <summary>
         /// Deserializes a JSON string using the generated default JsonSerializerContext.
         /// </summary>
-        public static global::Opik.RetrainGuardrailModelRequestFile? FromJson(
+        public static global::Opik.CustomModelPriceMatch? FromJson(
             string json)
         {
             return FromJson(
@@ -75,7 +75,7 @@ namespace Opik
         [global::System.Diagnostics.CodeAnalysis.RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
         [global::System.Diagnostics.CodeAnalysis.RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 #endif
-        public static global::Opik.RetrainGuardrailModelRequestFile? FromJson(
+        public static global::Opik.CustomModelPriceMatch? FromJson(
             string json,
             global::System.Text.Json.JsonSerializerOptions? jsonSerializerOptions = null)
         {
@@ -86,7 +86,7 @@ namespace Opik
                     global::Opik.SourceGenerationContext.Default);
             }
 
-            return global::System.Text.Json.JsonSerializer.Deserialize<global::Opik.RetrainGuardrailModelRequestFile>(
+            return global::System.Text.Json.JsonSerializer.Deserialize<global::Opik.CustomModelPriceMatch>(
                 json,
                 jsonSerializerOptions);
         }
@@ -94,20 +94,20 @@ namespace Opik
         /// <summary>
         /// Deserializes a JSON stream using the provided JsonSerializerContext.
         /// </summary>
-        public static async global::System.Threading.Tasks.ValueTask<global::Opik.RetrainGuardrailModelRequestFile?> FromJsonStreamAsync(
+        public static async global::System.Threading.Tasks.ValueTask<global::Opik.CustomModelPriceMatch?> FromJsonStreamAsync(
             global::System.IO.Stream jsonStream,
             global::System.Text.Json.Serialization.JsonSerializerContext jsonSerializerContext)
         {
             return (await global::System.Text.Json.JsonSerializer.DeserializeAsync(
                 jsonStream,
-                typeof(global::Opik.RetrainGuardrailModelRequestFile),
-                jsonSerializerContext).ConfigureAwait(false)) as global::Opik.RetrainGuardrailModelRequestFile;
+                typeof(global::Opik.CustomModelPriceMatch),
+                jsonSerializerContext).ConfigureAwait(false)) as global::Opik.CustomModelPriceMatch;
         }
 
         /// <summary>
         /// Deserializes a JSON stream using the generated default JsonSerializerContext.
         /// </summary>
-        public static global::System.Threading.Tasks.ValueTask<global::Opik.RetrainGuardrailModelRequestFile?> FromJsonStreamAsync(
+        public static global::System.Threading.Tasks.ValueTask<global::Opik.CustomModelPriceMatch?> FromJsonStreamAsync(
             global::System.IO.Stream jsonStream)
         {
             return FromJsonStreamAsync(
@@ -122,7 +122,7 @@ namespace Opik
         [global::System.Diagnostics.CodeAnalysis.RequiresUnreferencedCode("JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.")]
         [global::System.Diagnostics.CodeAnalysis.RequiresDynamicCode("JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.")]
 #endif
-        public static global::System.Threading.Tasks.ValueTask<global::Opik.RetrainGuardrailModelRequestFile?> FromJsonStreamAsync(
+        public static global::System.Threading.Tasks.ValueTask<global::Opik.CustomModelPriceMatch?> FromJsonStreamAsync(
             global::System.IO.Stream jsonStream,
             global::System.Text.Json.JsonSerializerOptions? jsonSerializerOptions = null)
         {
@@ -133,7 +133,7 @@ namespace Opik
                     global::Opik.SourceGenerationContext.Default);
             }
 
-            return global::System.Text.Json.JsonSerializer.DeserializeAsync<global::Opik.RetrainGuardrailModelRequestFile?>(
+            return global::System.Text.Json.JsonSerializer.DeserializeAsync<global::Opik.CustomModelPriceMatch?>(
                 jsonStream,
                 jsonSerializerOptions);
         }
