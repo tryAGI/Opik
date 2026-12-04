@@ -4,7 +4,7 @@
 namespace Opik
 {
     /// <summary>
-    /// The checks to run. Together they must fit in 64 questions to the decision service, asked in up to two calls of 32: each PII class and each topic list is one question, prompt injection is one
+    /// The checks to run. Together they must fit in 64 questions to the decision service, asked in up to two calls of 32: each PII class and each topic list is one question, prompt injection and a custom classifier are one each
     /// </summary>
     public sealed partial class ValidationDescriptor
     {
