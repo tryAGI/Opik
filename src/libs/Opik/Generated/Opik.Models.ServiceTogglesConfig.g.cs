@@ -53,9 +53,9 @@ namespace Opik
         /// <summary>
         ///
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("guardrailsTrainingEnabled")]
+        [global::System.Text.Json.Serialization.JsonPropertyName("guardrailsFineTuningEnabled")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required bool GuardrailsTrainingEnabled { get; set; }
+        public required bool GuardrailsFineTuningEnabled { get; set; }
 
         /// <summary>
         ///
@@ -251,7 +251,7 @@ namespace Opik
         /// <param name="spanUserDefinedMetricPythonEnabled"></param>
         /// <param name="guardrailsEnabled"></param>
         /// <param name="guardrailsValidationsEnabled"></param>
-        /// <param name="guardrailsTrainingEnabled"></param>
+        /// <param name="guardrailsFineTuningEnabled"></param>
         /// <param name="opikAIEnabled"></param>
         /// <param name="alertsEnabled"></param>
         /// <param name="welcomeWizardEnabled"></param>
@@ -292,7 +292,7 @@ namespace Opik
             bool spanUserDefinedMetricPythonEnabled,
             bool guardrailsEnabled,
             bool guardrailsValidationsEnabled,
-            bool guardrailsTrainingEnabled,
+            bool guardrailsFineTuningEnabled,
             bool opikAIEnabled,
             bool alertsEnabled,
             bool welcomeWizardEnabled,
@@ -326,7 +326,7 @@ namespace Opik
             this.SpanUserDefinedMetricPythonEnabled = spanUserDefinedMetricPythonEnabled;
             this.GuardrailsEnabled = guardrailsEnabled;
             this.GuardrailsValidationsEnabled = guardrailsValidationsEnabled;
-            this.GuardrailsTrainingEnabled = guardrailsTrainingEnabled;
+            this.GuardrailsFineTuningEnabled = guardrailsFineTuningEnabled;
             this.OpikAIEnabled = opikAIEnabled;
             this.AlertsEnabled = alertsEnabled;
             this.WelcomeWizardEnabled = welcomeWizardEnabled;
