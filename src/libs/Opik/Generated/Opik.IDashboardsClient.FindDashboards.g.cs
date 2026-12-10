@@ -18,6 +18,9 @@ namespace Opik
         /// Filter dashboards by name (partial match, case insensitive)
         /// </param>
         /// <param name="projectId"></param>
+        /// <param name="dashboardIds">
+        /// Filter dashboards by a JSON array of ids, at most 100. An empty array returns no dashboards; omit it to skip the filter
+        /// </param>
         /// <param name="sorting"></param>
         /// <param name="filters"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -28,6 +31,7 @@ namespace Opik
             int? size = default,
             string? name = default,
             global::System.Guid? projectId = default,
+            string? dashboardIds = default,
             string? sorting = default,
             string? filters = default,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
@@ -46,6 +50,9 @@ namespace Opik
         /// Filter dashboards by name (partial match, case insensitive)
         /// </param>
         /// <param name="projectId"></param>
+        /// <param name="dashboardIds">
+        /// Filter dashboards by a JSON array of ids, at most 100. An empty array returns no dashboards; omit it to skip the filter
+        /// </param>
         /// <param name="sorting"></param>
         /// <param name="filters"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -56,6 +63,7 @@ namespace Opik
             int? size = default,
             string? name = default,
             global::System.Guid? projectId = default,
+            string? dashboardIds = default,
             string? sorting = default,
             string? filters = default,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,

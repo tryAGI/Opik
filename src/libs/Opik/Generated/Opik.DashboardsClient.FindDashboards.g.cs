@@ -44,6 +44,7 @@ namespace Opik
             ref int? size,
             ref string? name,
             ref global::System.Guid? projectId,
+            ref string? dashboardIds,
             ref string? sorting,
             ref string? filters);
         partial void PrepareFindDashboardsRequest(
@@ -53,6 +54,7 @@ namespace Opik
             int? size,
             string? name,
             global::System.Guid? projectId,
+            string? dashboardIds,
             string? sorting,
             string? filters);
         partial void ProcessFindDashboardsResponse(
@@ -78,6 +80,9 @@ namespace Opik
         /// Filter dashboards by name (partial match, case insensitive)
         /// </param>
         /// <param name="projectId"></param>
+        /// <param name="dashboardIds">
+        /// Filter dashboards by a JSON array of ids, at most 100. An empty array returns no dashboards; omit it to skip the filter
+        /// </param>
         /// <param name="sorting"></param>
         /// <param name="filters"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -88,6 +93,7 @@ namespace Opik
             int? size = default,
             string? name = default,
             global::System.Guid? projectId = default,
+            string? dashboardIds = default,
             string? sorting = default,
             string? filters = default,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
@@ -98,6 +104,7 @@ namespace Opik
                 size: size,
                 name: name,
                 projectId: projectId,
+                dashboardIds: dashboardIds,
                 sorting: sorting,
                 filters: filters,
                 requestOptions: requestOptions,
@@ -120,6 +127,9 @@ namespace Opik
         /// Filter dashboards by name (partial match, case insensitive)
         /// </param>
         /// <param name="projectId"></param>
+        /// <param name="dashboardIds">
+        /// Filter dashboards by a JSON array of ids, at most 100. An empty array returns no dashboards; omit it to skip the filter
+        /// </param>
         /// <param name="sorting"></param>
         /// <param name="filters"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -130,6 +140,7 @@ namespace Opik
             int? size = default,
             string? name = default,
             global::System.Guid? projectId = default,
+            string? dashboardIds = default,
             string? sorting = default,
             string? filters = default,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
@@ -143,6 +154,7 @@ namespace Opik
                 size: ref size,
                 name: ref name,
                 projectId: ref projectId,
+                dashboardIds: ref dashboardIds,
                 sorting: ref sorting,
                 filters: ref filters);
 
@@ -179,6 +191,7 @@ namespace Opik
                                 .AddOptionalParameter("size", size?.ToString())
                                 .AddOptionalParameter("name", name)
                                 .AddOptionalParameter("project_id", projectId?.ToString())
+                                .AddOptionalParameter("dashboard_ids", dashboardIds)
                                 .AddOptionalParameter("sorting", sorting)
                                 .AddOptionalParameter("filters", filters)
                                 ;
@@ -226,6 +239,7 @@ namespace Opik
                     size: size,
                     name: name,
                     projectId: projectId,
+                    dashboardIds: dashboardIds,
                     sorting: sorting,
                     filters: filters);
 
@@ -406,6 +420,43 @@ namespace Opik
                                 retryReason: global::System.String.Empty,
                                 cancellationToken: __effectiveCancellationToken)).ConfigureAwait(false);
                 }
+                            // Bad Request
+                            if ((int)__response.StatusCode == 400)
+                            {
+                                string? __content_400 = null;
+                                global::System.Exception? __exception_400 = null;
+                                global::Opik.ErrorMessagePublic? __value_400 = null;
+                                try
+                                {
+                                    if (__effectiveReadResponseAsString)
+                                    {
+                                        __content_400 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+                                        __value_400 = __content_400 is not { Length: > 0 } ? null : global::Opik.ErrorMessagePublic.FromJson(__content_400, JsonSerializerContext);
+                                    }
+                                    else
+                                    {
+                                        __content_400 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+
+                                        __value_400 = __content_400 is not { Length: > 0 } ? null : global::Opik.ErrorMessagePublic.FromJson(__content_400, JsonSerializerContext);
+                                    }
+                                }
+                                catch (global::System.Exception __ex)
+                                {
+                                    __exception_400 = __ex;
+                                }
+
+
+                                throw global::Opik.ApiException<global::Opik.ErrorMessagePublic>.Create(
+                                    statusCode: __response.StatusCode,
+                                    message: __content_400 is { Length: > 0 } ? __content_400 : __response.ReasonPhrase ?? string.Empty,
+                                    innerException: __exception_400,
+                                    responseBody: __content_400,
+                                    responseObject: __value_400,
+                                    responseHeaders: global::System.Linq.Enumerable.ToDictionary(
+                                        __response.Headers,
+                                        h => h.Key,
+                                        h => h.Value));
+                            }
 
                             if (__effectiveReadResponseAsString)
                             {

@@ -4,7 +4,7 @@
 namespace Opik
 {
     /// <summary>
-    ///
+    /// Deprecated: the dashboard type will be removed and dashboards will accept any widget type
     /// </summary>
     public enum DashboardUpdatePublicType
     {
