@@ -1,6 +1,8 @@
 
 #nullable enable
 
+#pragma warning disable CS0618 // Type or member is obsolete
+
 namespace Opik
 {
     public partial class InsightsViewsClient
@@ -459,7 +461,6 @@ namespace Opik
         /// For project scope, specify either project_id or project_name. If project_name is provided and the project does not exist, it will be created. Ignored when project_id is provided. If neither is provided, the dashboard is created at workspace level.
         /// </param>
         /// <param name="name"></param>
-        /// <param name="type"></param>
         /// <param name="description"></param>
         /// <param name="config"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -470,7 +471,6 @@ namespace Opik
             global::Opik.JsonNodeWrite config,
             global::System.Guid? projectId = default,
             string? projectName = default,
-            global::Opik.DashboardWriteType? type = default,
             string? description = default,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -480,7 +480,6 @@ namespace Opik
                 ProjectId = projectId,
                 ProjectName = projectName,
                 Name = name,
-                Type = type,
                 Description = description,
                 Config = config,
             };

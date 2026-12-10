@@ -1,4 +1,6 @@
 
+#pragma warning disable CS0618 // Type or member is obsolete
+
 #nullable enable
 
 namespace Opik
@@ -28,10 +30,11 @@ namespace Opik
         public required string Name { get; set; }
 
         /// <summary>
-        ///
+        /// Deprecated: the dashboard type will be removed and dashboards will accept any widget type
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("type")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Opik.JsonConverters.DashboardWriteTypeJsonConverter))]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public global::Opik.DashboardWriteType? Type { get; set; }
 
         /// <summary>
@@ -64,7 +67,6 @@ namespace Opik
         /// <param name="projectName">
         /// For project scope, specify either project_id or project_name. If project_name is provided and the project does not exist, it will be created. Ignored when project_id is provided. If neither is provided, the dashboard is created at workspace level.
         /// </param>
-        /// <param name="type"></param>
         /// <param name="description"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -74,13 +76,11 @@ namespace Opik
             global::Opik.JsonNodeWrite config,
             global::System.Guid? projectId,
             string? projectName,
-            global::Opik.DashboardWriteType? type,
             string? description)
         {
             this.ProjectId = projectId;
             this.ProjectName = projectName;
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
-            this.Type = type;
             this.Description = description;
             this.Config = config ?? throw new global::System.ArgumentNullException(nameof(config));
         }

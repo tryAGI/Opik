@@ -421,15 +421,21 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ResponseFormatType), TypeInfoPropertyName = "ResponseFormatType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ToolType), TypeInfoPropertyName = "ToolType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardPublic))]
+    #pragma warning disable CS0618 // This registration names a deprecated API model.
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardPublicType), TypeInfoPropertyName = "DashboardPublicType2")]
+    #pragma warning restore CS0618
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardPublicScope), TypeInfoPropertyName = "DashboardPublicScope2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardWrite))]
+    #pragma warning disable CS0618 // This registration names a deprecated API model.
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardWriteType), TypeInfoPropertyName = "DashboardWriteType2")]
+    #pragma warning restore CS0618
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardPagePublic))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.DashboardPublic>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardWidgetQueryRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardUpdatePublic))]
+    #pragma warning disable CS0618 // This registration names a deprecated API model.
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardUpdatePublicType), TypeInfoPropertyName = "DashboardUpdatePublicType2")]
+    #pragma warning restore CS0618
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DatasetVersionPublic))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.EvaluatorItemPublic>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.EvaluatorItemPublic))]
@@ -1313,10 +1319,16 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ToolCallType?), TypeInfoPropertyName = "NullableToolCallType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ResponseFormatType?), TypeInfoPropertyName = "NullableResponseFormatType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ToolType?), TypeInfoPropertyName = "NullableToolType2")]
+    #pragma warning disable CS0618 // This registration names a deprecated API model.
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardPublicType?), TypeInfoPropertyName = "NullableDashboardPublicType2")]
+    #pragma warning restore CS0618
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardPublicScope?), TypeInfoPropertyName = "NullableDashboardPublicScope2")]
+    #pragma warning disable CS0618 // This registration names a deprecated API model.
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardWriteType?), TypeInfoPropertyName = "NullableDashboardWriteType2")]
+    #pragma warning restore CS0618
+    #pragma warning disable CS0618 // This registration names a deprecated API model.
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DashboardUpdatePublicType?), TypeInfoPropertyName = "NullableDashboardUpdatePublicType2")]
+    #pragma warning restore CS0618
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.EvaluatorItemPublicType?), TypeInfoPropertyName = "NullableEvaluatorItemPublicType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.DatasetItemFilterOperator?), TypeInfoPropertyName = "NullableDatasetItemFilterOperator2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.EvaluatorItemType?), TypeInfoPropertyName = "NullableEvaluatorItemType2")]

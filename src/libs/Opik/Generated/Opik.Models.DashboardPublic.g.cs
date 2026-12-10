@@ -1,4 +1,6 @@
 
+#pragma warning disable CS0618 // Type or member is obsolete
+
 #nullable enable
 
 namespace Opik
@@ -34,10 +36,11 @@ namespace Opik
         public required string Name { get; set; }
 
         /// <summary>
-        ///
+        /// Deprecated: the dashboard type will be removed and dashboards will accept any widget type
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("type")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Opik.JsonConverters.DashboardPublicTypeJsonConverter))]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public global::Opik.DashboardPublicType? Type { get; set; }
 
         /// <summary>
@@ -104,7 +107,6 @@ namespace Opik
         /// <param name="projectId">
         /// Project ID. Takes precedence over project_name when both are provided.
         /// </param>
-        /// <param name="type"></param>
         /// <param name="scope">
         /// Included only in responses
         /// </param>
@@ -130,7 +132,6 @@ namespace Opik
             global::System.Guid? id,
             string? workspaceId,
             global::System.Guid? projectId,
-            global::Opik.DashboardPublicType? type,
             global::Opik.DashboardPublicScope? scope,
             string? description,
             string? createdBy,
@@ -142,7 +143,6 @@ namespace Opik
             this.WorkspaceId = workspaceId;
             this.ProjectId = projectId;
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
-            this.Type = type;
             this.Scope = scope;
             this.Description = description;
             this.Config = config ?? throw new global::System.ArgumentNullException(nameof(config));

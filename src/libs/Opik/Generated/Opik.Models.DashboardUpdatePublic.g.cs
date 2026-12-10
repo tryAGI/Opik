@@ -1,4 +1,6 @@
 
+#pragma warning disable CS0618 // Type or member is obsolete
+
 #nullable enable
 
 namespace Opik
@@ -15,10 +17,11 @@ namespace Opik
         public string? Name { get; set; }
 
         /// <summary>
-        ///
+        /// Deprecated: the dashboard type will be removed and dashboards will accept any widget type
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("type")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Opik.JsonConverters.DashboardUpdatePublicTypeJsonConverter))]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public global::Opik.DashboardUpdatePublicType? Type { get; set; }
 
         /// <summary>
@@ -43,7 +46,6 @@ namespace Opik
         /// Initializes a new instance of the <see cref="DashboardUpdatePublic" /> class.
         /// </summary>
         /// <param name="name"></param>
-        /// <param name="type"></param>
         /// <param name="description"></param>
         /// <param name="config"></param>
 #if NET7_0_OR_GREATER
@@ -51,12 +53,10 @@ namespace Opik
 #endif
         public DashboardUpdatePublic(
             string? name,
-            global::Opik.DashboardUpdatePublicType? type,
             string? description,
             global::Opik.JsonNodePublic? config)
         {
             this.Name = name;
-            this.Type = type;
             this.Description = description;
             this.Config = config;
         }

@@ -1,5 +1,7 @@
 #nullable enable
 
+#pragma warning disable CS0618 // Type or member is obsolete
+
 namespace Opik
 {
     public partial interface IInsightsViewsClient
@@ -40,7 +42,6 @@ namespace Opik
         /// </summary>
         /// <param name="insightsViewId"></param>
         /// <param name="name"></param>
-        /// <param name="type"></param>
         /// <param name="description"></param>
         /// <param name="config"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -49,7 +50,6 @@ namespace Opik
         global::System.Threading.Tasks.Task<global::Opik.DashboardPublic> UpdateInsightsViewAsync(
             global::System.Guid insightsViewId,
             string? name = default,
-            global::Opik.DashboardUpdatePublicType? type = default,
             string? description = default,
             global::Opik.JsonNodePublic? config = default,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
