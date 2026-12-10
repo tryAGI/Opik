@@ -371,7 +371,7 @@ namespace Opik
                                 retryReason: global::System.String.Empty,
                                 cancellationToken: __effectiveCancellationToken)).ConfigureAwait(false);
                 }
-                            // Guardrail model training is not enabled for this deployment, or guardrails are not enabled for the workspace's organization
+                            // Guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization
                             if ((int)__response.StatusCode == 403)
                             {
                                 string? __content_403 = null;

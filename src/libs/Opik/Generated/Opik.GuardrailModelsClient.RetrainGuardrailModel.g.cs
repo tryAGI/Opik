@@ -427,7 +427,7 @@ namespace Opik
                                         h => h.Key,
                                         h => h.Value));
                             }
-                            // The caller lacks the workspace settings permission, or guardrail model training is not enabled for this deployment, or guardrails are not enabled for the workspace's organization
+                            // The caller lacks the workspace settings permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization
                             if ((int)__response.StatusCode == 403)
                             {
                                 string? __content_403 = null;
@@ -1088,7 +1088,7 @@ namespace Opik
                                         h => h.Key,
                                         h => h.Value));
                             }
-                            // The caller lacks the workspace settings permission, or guardrail model training is not enabled for this deployment, or guardrails are not enabled for the workspace's organization
+                            // The caller lacks the workspace settings permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization
                             if ((int)__response.StatusCode == 403)
                             {
                                 string? __content_403 = null;
@@ -1707,7 +1707,7 @@ namespace Opik
                                         h => h.Key,
                                         h => h.Value));
                             }
-                            // The caller lacks the workspace settings permission, or guardrail model training is not enabled for this deployment, or guardrails are not enabled for the workspace's organization
+                            // The caller lacks the workspace settings permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization
                             if ((int)__response.StatusCode == 403)
                             {
                                 string? __content_403 = null;

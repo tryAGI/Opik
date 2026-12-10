@@ -46,6 +46,12 @@ namespace Opik
         public int Attempt { get; set; } = default!;
 
         /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("metadata")]
+        public global::Opik.JsonNode? Metadata { get; set; }
+
+        /// <summary>
         /// When the run reached completed, failed or cancelled; null while it is in flight<br/>
         /// Included only in responses
         /// </summary>
@@ -93,6 +99,7 @@ namespace Opik
         /// Why the run ended failed or cancelled; null otherwise<br/>
         /// Included only in responses
         /// </param>
+        /// <param name="metadata"></param>
         /// <param name="finishedAt">
         /// When the run reached completed, failed or cancelled; null while it is in flight<br/>
         /// Included only in responses
@@ -127,6 +134,7 @@ namespace Opik
 #endif
         public GuardrailTrainingRun(
             string? statusMessage,
+            global::Opik.JsonNode? metadata,
             global::System.DateTime? finishedAt,
             global::System.Guid id = default!,
             global::System.Guid modelId = default!,
@@ -142,6 +150,7 @@ namespace Opik
             this.Status = status;
             this.StatusMessage = statusMessage;
             this.Attempt = attempt;
+            this.Metadata = metadata;
             this.FinishedAt = finishedAt;
             this.CreatedAt = createdAt;
             this.CreatedBy = createdBy;
