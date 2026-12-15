@@ -3,7 +3,7 @@
 
 namespace Opik
 {
-    public partial class DashboardSavedQueriesClient
+    public partial class SystemDashboardSavedQueriesClient
     {
 
         private static readonly global::Opik.AutoSDKServer[] s_GetDashboardSavedQueryServers = new global::Opik.AutoSDKServer[]

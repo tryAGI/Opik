@@ -45,6 +45,24 @@ namespace Opik
         public int? Unchanged { get; set; }
 
         /// <summary>
+        /// Fields this save adds; absent when it leaves the fields as they are
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("fields_created")]
+        public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceField>? FieldsCreated { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("fields_updated")]
+        public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceFieldChange>? FieldsUpdated { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("fields_deleted")]
+        public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceField>? FieldsDeleted { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("warnings")]
@@ -67,6 +85,11 @@ namespace Opik
         /// <param name="updated"></param>
         /// <param name="deleted"></param>
         /// <param name="unchanged"></param>
+        /// <param name="fieldsCreated">
+        /// Fields this save adds; absent when it leaves the fields as they are
+        /// </param>
+        /// <param name="fieldsUpdated"></param>
+        /// <param name="fieldsDeleted"></param>
         /// <param name="warnings"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -78,6 +101,9 @@ namespace Opik
             global::System.Collections.Generic.IList<global::Opik.CustomModelPriceChange>? updated,
             global::System.Collections.Generic.IList<global::Opik.CustomModelPriceRow>? deleted,
             int? unchanged,
+            global::System.Collections.Generic.IList<global::Opik.CustomModelPriceField>? fieldsCreated,
+            global::System.Collections.Generic.IList<global::Opik.CustomModelPriceFieldChange>? fieldsUpdated,
+            global::System.Collections.Generic.IList<global::Opik.CustomModelPriceField>? fieldsDeleted,
             global::System.Collections.Generic.IList<global::Opik.Problem>? warnings)
         {
             this.Version = version;
@@ -86,6 +112,9 @@ namespace Opik
             this.Updated = updated;
             this.Deleted = deleted;
             this.Unchanged = unchanged;
+            this.FieldsCreated = fieldsCreated;
+            this.FieldsUpdated = fieldsUpdated;
+            this.FieldsDeleted = fieldsDeleted;
             this.Warnings = warnings;
         }
 

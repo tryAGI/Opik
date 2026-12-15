@@ -102,6 +102,19 @@ namespace Opik
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("customRatesEnabled")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required bool CustomRatesEnabled { get; set; }
+
+        /// <summary>
+        /// Included only in requests
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("customRatesOrganizations")]
+        public string? CustomRatesOrganizations { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("datasetVersioningEnabled")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required bool DatasetVersioningEnabled { get; set; }
@@ -258,6 +271,7 @@ namespace Opik
         /// <param name="exportEnabled"></param>
         /// <param name="costIntelligenceEnabled"></param>
         /// <param name="modelPricesEnabled"></param>
+        /// <param name="customRatesEnabled"></param>
         /// <param name="datasetVersioningEnabled"></param>
         /// <param name="datasetExportEnabled"></param>
         /// <param name="demoDataEnabled"></param>
@@ -275,6 +289,9 @@ namespace Opik
         /// <param name="projectHomepageEnabled"></param>
         /// <param name="annotationQueueAutomationEnabled"></param>
         /// <param name="eventBridgeAlertsEnabled"></param>
+        /// <param name="customRatesOrganizations">
+        /// Included only in requests
+        /// </param>
         /// <param name="defaultPageSize"></param>
         /// <param name="customChartsEnabledForWorkspace">
         /// Included only in responses
@@ -299,6 +316,7 @@ namespace Opik
             bool exportEnabled,
             bool costIntelligenceEnabled,
             bool modelPricesEnabled,
+            bool customRatesEnabled,
             bool datasetVersioningEnabled,
             bool datasetExportEnabled,
             bool demoDataEnabled,
@@ -316,6 +334,7 @@ namespace Opik
             bool projectHomepageEnabled,
             bool annotationQueueAutomationEnabled,
             bool eventBridgeAlertsEnabled,
+            string? customRatesOrganizations,
             int? defaultPageSize,
             bool? customChartsEnabledForWorkspace,
             bool? topicsEnabled)
@@ -333,6 +352,8 @@ namespace Opik
             this.ExportEnabled = exportEnabled;
             this.CostIntelligenceEnabled = costIntelligenceEnabled;
             this.ModelPricesEnabled = modelPricesEnabled;
+            this.CustomRatesEnabled = customRatesEnabled;
+            this.CustomRatesOrganizations = customRatesOrganizations;
             this.DatasetVersioningEnabled = datasetVersioningEnabled;
             this.DatasetExportEnabled = datasetExportEnabled;
             this.DemoDataEnabled = demoDataEnabled;

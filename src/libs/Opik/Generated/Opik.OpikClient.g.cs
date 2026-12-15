@@ -193,7 +193,7 @@ namespace Opik
         };
 
         /// <summary>
-        /// Internal endpoints for the queries Ollie chart widgets run.
+        /// Saved queries Ollie chart and view widgets run.
         /// </summary>
         public DashboardSavedQueriesClient DashboardSavedQueries => new DashboardSavedQueriesClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
         {
@@ -486,6 +486,16 @@ namespace Opik
         /// Internal endpoints to run free-form analytics SQL.
         /// </summary>
         public SystemAnalyticsQueriesClient SystemAnalyticsQueries => new SystemAnalyticsQueriesClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
+        {
+            ReadResponseAsString = ReadResponseAsString,
+            JsonSerializerContextProvider = JsonSerializerContextProvider,
+            AutoSDKServerConfiguration = AutoSDKServerConfiguration,
+        };
+
+        /// <summary>
+        /// Internal endpoints for the queries Ollie chart and view widgets run.
+        /// </summary>
+        public SystemDashboardSavedQueriesClient SystemDashboardSavedQueries => new SystemDashboardSavedQueriesClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
         {
             ReadResponseAsString = ReadResponseAsString,
             JsonSerializerContextProvider = JsonSerializerContextProvider,

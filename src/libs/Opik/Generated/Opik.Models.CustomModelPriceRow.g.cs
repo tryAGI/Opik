@@ -74,6 +74,12 @@ namespace Opik
         public string? Note { get; set; }
 
         /// <summary>
+        /// Rates for priced fields; absent when custom rates are off. Left out of a replace, the saved rates stay
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("custom_rates")]
+        public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceRate>? CustomRates { get; set; }
+
+        /// <summary>
         /// Included only in responses
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("created_at")]
@@ -130,6 +136,9 @@ namespace Opik
         /// </param>
         /// <param name="aliasOf"></param>
         /// <param name="note"></param>
+        /// <param name="customRates">
+        /// Rates for priced fields; absent when custom rates are off. Left out of a replace, the saved rates stay
+        /// </param>
         /// <param name="createdAt">
         /// Included only in responses
         /// </param>
@@ -156,6 +165,7 @@ namespace Opik
             string? cacheWritePrice,
             global::Opik.CustomModelPriceAliasOf? aliasOf,
             string? note,
+            global::System.Collections.Generic.IList<global::Opik.CustomModelPriceRate>? customRates,
             global::System.DateTime? createdAt,
             string? createdBy,
             global::System.DateTime? lastUpdatedAt,
@@ -171,6 +181,7 @@ namespace Opik
             this.CacheWritePrice = cacheWritePrice;
             this.AliasOf = aliasOf;
             this.Note = note;
+            this.CustomRates = customRates;
             this.CreatedAt = createdAt;
             this.CreatedBy = createdBy;
             this.LastUpdatedAt = lastUpdatedAt;

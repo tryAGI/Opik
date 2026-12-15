@@ -16,6 +16,12 @@ namespace Opik
         public required global::System.Collections.Generic.IList<global::Opik.JsonNode> Rows { get; set; }
 
         /// <summary>
+        /// The whole list of priced fields after the change; absent keeps the saved fields, empty deletes them
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("fields")]
+        public global::System.Collections.Generic.IList<global::Opik.JsonNode>? Fields { get; set; }
+
+        /// <summary>
         /// The version the rows were read at; a newer list answers 409 and saves nothing
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("expected_version")]
@@ -33,6 +39,9 @@ namespace Opik
         /// <param name="rows">
         /// The whole list after the change; rows left out are deleted
         /// </param>
+        /// <param name="fields">
+        /// The whole list of priced fields after the change; absent keeps the saved fields, empty deletes them
+        /// </param>
         /// <param name="expectedVersion">
         /// The version the rows were read at; a newer list answers 409 and saves nothing
         /// </param>
@@ -41,9 +50,11 @@ namespace Opik
 #endif
         public CustomModelPriceReplace(
             global::System.Collections.Generic.IList<global::Opik.JsonNode> rows,
+            global::System.Collections.Generic.IList<global::Opik.JsonNode>? fields,
             long? expectedVersion)
         {
             this.Rows = rows ?? throw new global::System.ArgumentNullException(nameof(rows));
+            this.Fields = fields;
             this.ExpectedVersion = expectedVersion;
         }
 

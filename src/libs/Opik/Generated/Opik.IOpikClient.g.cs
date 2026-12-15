@@ -149,7 +149,7 @@ namespace Opik
         public CheckClient Check { get; }
 
         /// <summary>
-        /// Internal endpoints for the queries Ollie chart widgets run.
+        /// Saved queries Ollie chart and view widgets run.
         /// </summary>
         public DashboardSavedQueriesClient DashboardSavedQueries { get; }
 
@@ -297,6 +297,11 @@ namespace Opik
         /// Internal endpoints to run free-form analytics SQL.
         /// </summary>
         public SystemAnalyticsQueriesClient SystemAnalyticsQueries { get; }
+
+        /// <summary>
+        /// Internal endpoints for the queries Ollie chart and view widgets run.
+        /// </summary>
+        public SystemDashboardSavedQueriesClient SystemDashboardSavedQueries { get; }
 
         /// <summary>
         /// System usage related resource.

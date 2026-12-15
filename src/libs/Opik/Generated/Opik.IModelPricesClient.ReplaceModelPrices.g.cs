@@ -48,6 +48,9 @@ namespace Opik
         /// <param name="rows">
         /// The whole list after the change; rows left out are deleted
         /// </param>
+        /// <param name="fields">
+        /// The whole list of priced fields after the change; absent keeps the saved fields, empty deletes them
+        /// </param>
         /// <param name="expectedVersion">
         /// The version the rows were read at; a newer list answers 409 and saves nothing
         /// </param>
@@ -57,6 +60,7 @@ namespace Opik
         global::System.Threading.Tasks.Task<global::Opik.CustomModelPriceReplaceResult> ReplaceModelPricesAsync(
             global::System.Collections.Generic.IList<global::Opik.JsonNode> rows,
             bool? dryRun = default,
+            global::System.Collections.Generic.IList<global::Opik.JsonNode>? fields = default,
             long? expectedVersion = default,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);

@@ -58,7 +58,7 @@ namespace Opik
 
         /// <summary>
         /// Find pinned insights views<br/>
-        /// Find the requested insights views of a project and the project's default insights views. The first call for a project creates its default insights views
+        /// Find the requested insights views of a project and the project's default insights views. Not read-only: the first call for a project creates its default insights views, once per project, also for a user who may only view dashboards. A default that was deleted is not created again
         /// </summary>
         /// <param name="projectId"></param>
         /// <param name="insightsViewIds">
@@ -84,7 +84,7 @@ namespace Opik
         }
         /// <summary>
         /// Find pinned insights views<br/>
-        /// Find the requested insights views of a project and the project's default insights views. The first call for a project creates its default insights views
+        /// Find the requested insights views of a project and the project's default insights views. Not read-only: the first call for a project creates its default insights views, once per project, also for a user who may only view dashboards. A default that was deleted is not created again
         /// </summary>
         /// <param name="projectId"></param>
         /// <param name="insightsViewIds">
