@@ -6,7 +6,7 @@ namespace Opik
     public partial class DashboardSavedQueriesClient
     {
 
-        private static readonly global::Opik.AutoSDKServer[] s_CreateDashboardSavedQueryServers = new global::Opik.AutoSDKServer[]
+        private static readonly global::Opik.AutoSDKServer[] s_GetDashboardQueryServers = new global::Opik.AutoSDKServer[]
         {            new global::Opik.AutoSDKServer(
                 id: "http-localhost-api",
                 name: "Local server",
@@ -20,7 +20,7 @@ namespace Opik
         };
 
 
-        private static readonly global::Opik.EndPointSecurityRequirement s_CreateDashboardSavedQuerySecurityRequirement0 =
+        private static readonly global::Opik.EndPointSecurityRequirement s_GetDashboardQuerySecurityRequirement0 =
             new global::Opik.EndPointSecurityRequirement
             {
                 Authorizations = new global::Opik.EndPointAuthorizationRequirement[]
@@ -34,43 +34,41 @@ namespace Opik
                     },
                 },
             };
-        private static readonly global::Opik.EndPointSecurityRequirement[] s_CreateDashboardSavedQuerySecurityRequirements =
+        private static readonly global::Opik.EndPointSecurityRequirement[] s_GetDashboardQuerySecurityRequirements =
             new global::Opik.EndPointSecurityRequirement[]
-            {                s_CreateDashboardSavedQuerySecurityRequirement0,
+            {                s_GetDashboardQuerySecurityRequirement0,
             };
-        partial void PrepareCreateDashboardSavedQueryArguments(
+        partial void PrepareGetDashboardQueryArguments(
             global::System.Net.Http.HttpClient httpClient,
-            global::Opik.DashboardSavedQuery request);
-        partial void PrepareCreateDashboardSavedQueryRequest(
+            ref global::System.Guid id);
+        partial void PrepareGetDashboardQueryRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
-            global::Opik.DashboardSavedQuery request);
-        partial void ProcessCreateDashboardSavedQueryResponse(
+            global::System.Guid id);
+        partial void ProcessGetDashboardQueryResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
 
-        partial void ProcessCreateDashboardSavedQueryResponseContent(
+        partial void ProcessGetDashboardQueryResponseContent(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage,
             ref string content);
 
         /// <summary>
-        /// Save a chart query<br/>
-        /// Saves the query of an Ollie chart so a dashboard widget can reference it by id.
+        /// Get a chart query<br/>
+        /// Gets a saved chart query of the caller's workspace by id, its SQL as saved, placeholders included. Returns 501 when Custom Charts or its public endpoints are not enabled.
         /// </summary>
-        /// <param name="request"></param>
+        /// <param name="id"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Opik.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Opik.DashboardSavedQuery> CreateDashboardSavedQueryAsync(
-
-            global::Opik.DashboardSavedQuery request,
+        public async global::System.Threading.Tasks.Task<global::Opik.DashboardSavedQuery> GetDashboardQueryAsync(
+            global::System.Guid id,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
-            var __response = await CreateDashboardSavedQueryAsResponseAsync(
-
-                request: request,
+            var __response = await GetDashboardQueryAsResponseAsync(
+                id: id,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
             ).ConfigureAwait(false);
@@ -78,32 +76,29 @@ namespace Opik
             return __response.Body;
         }
         /// <summary>
-        /// Save a chart query<br/>
-        /// Saves the query of an Ollie chart so a dashboard widget can reference it by id.
+        /// Get a chart query<br/>
+        /// Gets a saved chart query of the caller's workspace by id, its SQL as saved, placeholders included. Returns 501 when Custom Charts or its public endpoints are not enabled.
         /// </summary>
-        /// <param name="request"></param>
+        /// <param name="id"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Opik.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Opik.AutoSDKHttpResponse<global::Opik.DashboardSavedQuery>> CreateDashboardSavedQueryAsResponseAsync(
-
-            global::Opik.DashboardSavedQuery request,
+        public async global::System.Threading.Tasks.Task<global::Opik.AutoSDKHttpResponse<global::Opik.DashboardSavedQuery>> GetDashboardQueryAsResponseAsync(
+            global::System.Guid id,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
-            request = request ?? throw new global::System.ArgumentNullException(nameof(request));
-
             PrepareArguments(
                 client: HttpClient);
-            PrepareCreateDashboardSavedQueryArguments(
+            PrepareGetDashboardQueryArguments(
                 httpClient: HttpClient,
-                request: request);
+                id: ref id);
 
 
             var __authorizations = global::Opik.EndPointSecurityResolver.ResolveAuthorizations(
                 availableAuthorizations: Authorizations,
-                securityRequirements: s_CreateDashboardSavedQuerySecurityRequirements,
-                operationName: "CreateDashboardSavedQueryAsync");
+                securityRequirements: s_GetDashboardQuerySecurityRequirements,
+                operationName: "GetDashboardQueryAsync");
 
             using var __timeoutCancellationTokenSource = global::Opik.AutoSDKRequestOptionsSupport.CreateTimeoutCancellationTokenSource(
                 clientOptions: Options,
@@ -123,9 +118,9 @@ namespace Opik
             {
 
                             var __pathBuilder = new global::Opik.PathBuilder(
-                                path: "/v1/internal/dashboard-saved-queries",
+                                path: $"/v1/private/dashboard-saved-queries/{id}",
                                 baseUri: ResolveBaseUri(
-                                servers: s_CreateDashboardSavedQueryServers,
+                                servers: s_GetDashboardQueryServers,
                                 defaultBaseUrl: "http://localhost:5173/api"));
                             var __path = __pathBuilder.ToString();
                 __path = global::Opik.AutoSDKRequestOptionsSupport.AppendQueryParameters(
@@ -133,7 +128,7 @@ namespace Opik
                     clientParameters: Options.QueryParameters,
                     requestParameters: requestOptions?.QueryParameters);
                 var __httpRequest = new global::System.Net.Http.HttpRequestMessage(
-                    method: global::System.Net.Http.HttpMethod.Post,
+                    method: global::System.Net.Http.HttpMethod.Get,
                     requestUri: new global::System.Uri(__path, global::System.UriKind.RelativeOrAbsolute));
 #if NET6_0_OR_GREATER
                 __httpRequest.Version = global::System.Net.HttpVersion.Version11;
@@ -156,12 +151,6 @@ namespace Opik
                     __httpRequest.Headers.Add(__authorization.Name, __authorization.Value);
                 }
             }
-                            var __httpRequestContentBody = request.ToJson(JsonSerializerContext);
-                            var __httpRequestContent = new global::System.Net.Http.StringContent(
-                                content: __httpRequestContentBody,
-                                encoding: global::System.Text.Encoding.UTF8,
-                                mediaType: "application/json");
-                            __httpRequest.Content = __httpRequestContent;
                 global::Opik.AutoSDKRequestOptionsSupport.ApplyHeaders(
                     request: __httpRequest,
                     clientHeaders: Options.Headers,
@@ -170,10 +159,10 @@ namespace Opik
                 PrepareRequest(
                     client: HttpClient,
                     request: __httpRequest);
-                PrepareCreateDashboardSavedQueryRequest(
+                PrepareGetDashboardQueryRequest(
                     httpClient: HttpClient,
                     httpRequestMessage: __httpRequest,
-                    request: request);
+                    id: id);
 
                 return __httpRequest;
             }
@@ -190,10 +179,10 @@ namespace Opik
                     await global::Opik.AutoSDKRequestOptionsSupport.OnBeforeRequestAsync(
                             clientOptions: Options,
                             context: global::Opik.AutoSDKRequestOptionsSupport.CreateHookContext(
-                                operationId: "CreateDashboardSavedQuery",
-                                methodName: "CreateDashboardSavedQueryAsync",
-                                pathTemplate: "\"/v1/internal/dashboard-saved-queries\"",
-                                httpMethod: "POST",
+                                operationId: "GetDashboardQuery",
+                                methodName: "GetDashboardQueryAsync",
+                                pathTemplate: "$\"/v1/private/dashboard-saved-queries/{id}\"",
+                                httpMethod: "GET",
                                 baseUri: BaseUri,
                                 request: __httpRequest ?? throw new global::System.InvalidOperationException("The HTTP request was not created before invoking a request hook."),
                                 response: null,
@@ -224,10 +213,10 @@ namespace Opik
                         await global::Opik.AutoSDKRequestOptionsSupport.OnAfterErrorAsync(
                             clientOptions: Options,
                             context: global::Opik.AutoSDKRequestOptionsSupport.CreateHookContext(
-                                operationId: "CreateDashboardSavedQuery",
-                                methodName: "CreateDashboardSavedQueryAsync",
-                                pathTemplate: "\"/v1/internal/dashboard-saved-queries\"",
-                                httpMethod: "POST",
+                                operationId: "GetDashboardQuery",
+                                methodName: "GetDashboardQueryAsync",
+                                pathTemplate: "$\"/v1/private/dashboard-saved-queries/{id}\"",
+                                httpMethod: "GET",
                                 baseUri: BaseUri,
                                 request: __httpRequest ?? throw new global::System.InvalidOperationException("The HTTP request was not created before invoking a request hook."),
                                 response: null,
@@ -265,10 +254,10 @@ namespace Opik
                         await global::Opik.AutoSDKRequestOptionsSupport.OnAfterErrorAsync(
                             clientOptions: Options,
                             context: global::Opik.AutoSDKRequestOptionsSupport.CreateHookContext(
-                                operationId: "CreateDashboardSavedQuery",
-                                methodName: "CreateDashboardSavedQueryAsync",
-                                pathTemplate: "\"/v1/internal/dashboard-saved-queries\"",
-                                httpMethod: "POST",
+                                operationId: "GetDashboardQuery",
+                                methodName: "GetDashboardQueryAsync",
+                                pathTemplate: "$\"/v1/private/dashboard-saved-queries/{id}\"",
+                                httpMethod: "GET",
                                 baseUri: BaseUri,
                                 request: __httpRequest ?? throw new global::System.InvalidOperationException("The HTTP request was not created before invoking a request hook."),
                                 response: __response,
@@ -305,7 +294,7 @@ namespace Opik
                 ProcessResponse(
                     client: HttpClient,
                     response: __response);
-                ProcessCreateDashboardSavedQueryResponse(
+                ProcessGetDashboardQueryResponse(
                     httpClient: HttpClient,
                     httpResponseMessage: __response);
                 if (__response.IsSuccessStatusCode)
@@ -313,10 +302,10 @@ namespace Opik
                     await global::Opik.AutoSDKRequestOptionsSupport.OnAfterSuccessAsync(
                             clientOptions: Options,
                             context: global::Opik.AutoSDKRequestOptionsSupport.CreateHookContext(
-                                operationId: "CreateDashboardSavedQuery",
-                                methodName: "CreateDashboardSavedQueryAsync",
-                                pathTemplate: "\"/v1/internal/dashboard-saved-queries\"",
-                                httpMethod: "POST",
+                                operationId: "GetDashboardQuery",
+                                methodName: "GetDashboardQueryAsync",
+                                pathTemplate: "$\"/v1/private/dashboard-saved-queries/{id}\"",
+                                httpMethod: "GET",
                                 baseUri: BaseUri,
                                 request: __httpRequest ?? throw new global::System.InvalidOperationException("The HTTP request was not created before invoking a request hook."),
                                 response: __response,
@@ -335,10 +324,10 @@ namespace Opik
                     await global::Opik.AutoSDKRequestOptionsSupport.OnAfterErrorAsync(
                             clientOptions: Options,
                             context: global::Opik.AutoSDKRequestOptionsSupport.CreateHookContext(
-                                operationId: "CreateDashboardSavedQuery",
-                                methodName: "CreateDashboardSavedQueryAsync",
-                                pathTemplate: "\"/v1/internal/dashboard-saved-queries\"",
-                                httpMethod: "POST",
+                                operationId: "GetDashboardQuery",
+                                methodName: "GetDashboardQueryAsync",
+                                pathTemplate: "$\"/v1/private/dashboard-saved-queries/{id}\"",
+                                httpMethod: "GET",
                                 baseUri: BaseUri,
                                 request: __httpRequest ?? throw new global::System.InvalidOperationException("The HTTP request was not created before invoking a request hook."),
                                 response: __response,
@@ -352,38 +341,112 @@ namespace Opik
                                 retryReason: global::System.String.Empty,
                                 cancellationToken: __effectiveCancellationToken)).ConfigureAwait(false);
                 }
-                            // Unprocessable Content
-                            if ((int)__response.StatusCode == 422)
+                            // Forbidden
+                            if ((int)__response.StatusCode == 403)
                             {
-                                string? __content_422 = null;
-                                global::System.Exception? __exception_422 = null;
-                                global::Opik.ErrorMessage? __value_422 = null;
+                                string? __content_403 = null;
+                                global::System.Exception? __exception_403 = null;
+                                global::Opik.ErrorMessage? __value_403 = null;
                                 try
                                 {
                                     if (__effectiveReadResponseAsString)
                                     {
-                                        __content_422 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
-                                        __value_422 = __content_422 is not { Length: > 0 } ? null : global::Opik.ErrorMessage.FromJson(__content_422, JsonSerializerContext);
+                                        __content_403 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+                                        __value_403 = __content_403 is not { Length: > 0 } ? null : global::Opik.ErrorMessage.FromJson(__content_403, JsonSerializerContext);
                                     }
                                     else
                                     {
-                                        __content_422 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+                                        __content_403 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
 
-                                        __value_422 = __content_422 is not { Length: > 0 } ? null : global::Opik.ErrorMessage.FromJson(__content_422, JsonSerializerContext);
+                                        __value_403 = __content_403 is not { Length: > 0 } ? null : global::Opik.ErrorMessage.FromJson(__content_403, JsonSerializerContext);
                                     }
                                 }
                                 catch (global::System.Exception __ex)
                                 {
-                                    __exception_422 = __ex;
+                                    __exception_403 = __ex;
                                 }
 
 
                                 throw global::Opik.ApiException<global::Opik.ErrorMessage>.Create(
                                     statusCode: __response.StatusCode,
-                                    message: __content_422 is { Length: > 0 } ? __content_422 : __response.ReasonPhrase ?? string.Empty,
-                                    innerException: __exception_422,
-                                    responseBody: __content_422,
-                                    responseObject: __value_422,
+                                    message: __content_403 is { Length: > 0 } ? __content_403 : __response.ReasonPhrase ?? string.Empty,
+                                    innerException: __exception_403,
+                                    responseBody: __content_403,
+                                    responseObject: __value_403,
+                                    responseHeaders: global::System.Linq.Enumerable.ToDictionary(
+                                        __response.Headers,
+                                        h => h.Key,
+                                        h => h.Value));
+                            }
+                            // Not found
+                            if ((int)__response.StatusCode == 404)
+                            {
+                                string? __content_404 = null;
+                                global::System.Exception? __exception_404 = null;
+                                global::Opik.ErrorMessage? __value_404 = null;
+                                try
+                                {
+                                    if (__effectiveReadResponseAsString)
+                                    {
+                                        __content_404 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+                                        __value_404 = __content_404 is not { Length: > 0 } ? null : global::Opik.ErrorMessage.FromJson(__content_404, JsonSerializerContext);
+                                    }
+                                    else
+                                    {
+                                        __content_404 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+
+                                        __value_404 = __content_404 is not { Length: > 0 } ? null : global::Opik.ErrorMessage.FromJson(__content_404, JsonSerializerContext);
+                                    }
+                                }
+                                catch (global::System.Exception __ex)
+                                {
+                                    __exception_404 = __ex;
+                                }
+
+
+                                throw global::Opik.ApiException<global::Opik.ErrorMessage>.Create(
+                                    statusCode: __response.StatusCode,
+                                    message: __content_404 is { Length: > 0 } ? __content_404 : __response.ReasonPhrase ?? string.Empty,
+                                    innerException: __exception_404,
+                                    responseBody: __content_404,
+                                    responseObject: __value_404,
+                                    responseHeaders: global::System.Linq.Enumerable.ToDictionary(
+                                        __response.Headers,
+                                        h => h.Key,
+                                        h => h.Value));
+                            }
+                            // Too many requests; retry after the RateLimit-Reset delay
+                            if ((int)__response.StatusCode == 429)
+                            {
+                                string? __content_429 = null;
+                                global::System.Exception? __exception_429 = null;
+                                global::Opik.ErrorMessage? __value_429 = null;
+                                try
+                                {
+                                    if (__effectiveReadResponseAsString)
+                                    {
+                                        __content_429 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+                                        __value_429 = __content_429 is not { Length: > 0 } ? null : global::Opik.ErrorMessage.FromJson(__content_429, JsonSerializerContext);
+                                    }
+                                    else
+                                    {
+                                        __content_429 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+
+                                        __value_429 = __content_429 is not { Length: > 0 } ? null : global::Opik.ErrorMessage.FromJson(__content_429, JsonSerializerContext);
+                                    }
+                                }
+                                catch (global::System.Exception __ex)
+                                {
+                                    __exception_429 = __ex;
+                                }
+
+
+                                throw global::Opik.ApiException<global::Opik.ErrorMessage>.Create(
+                                    statusCode: __response.StatusCode,
+                                    message: __content_429 is { Length: > 0 } ? __content_429 : __response.ReasonPhrase ?? string.Empty,
+                                    innerException: __exception_429,
+                                    responseBody: __content_429,
+                                    responseObject: __value_429,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
                                         __response.Headers,
                                         h => h.Key,
@@ -434,7 +497,7 @@ namespace Opik
                                     client: HttpClient,
                                     response: __response,
                                     content: ref __content);
-                                ProcessCreateDashboardSavedQueryResponseContent(
+                                ProcessGetDashboardQueryResponseContent(
                                     httpClient: HttpClient,
                                     httpResponseMessage: __response,
                                     content: ref __content);
@@ -516,34 +579,6 @@ namespace Opik
             {
                 __httpRequest?.Dispose();
             }
-        }
-        /// <summary>
-        /// Save a chart query<br/>
-        /// Saves the query of an Ollie chart so a dashboard widget can reference it by id.
-        /// </summary>
-        /// <param name="projectId">
-        /// Project the query is bounded to. Omit for every project in the workspace.
-        /// </param>
-        /// <param name="sql"></param>
-        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
-        /// <param name="cancellationToken">The token to cancel the operation with</param>
-        /// <exception cref="global::System.InvalidOperationException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Opik.DashboardSavedQuery> CreateDashboardSavedQueryAsync(
-            string sql,
-            global::System.Guid? projectId = default,
-            global::Opik.AutoSDKRequestOptions? requestOptions = default,
-            global::System.Threading.CancellationToken cancellationToken = default)
-        {
-            var __request = new global::Opik.DashboardSavedQuery
-            {
-                ProjectId = projectId,
-                Sql = sql,
-            };
-
-            return await CreateDashboardSavedQueryAsync(
-                request: __request,
-                requestOptions: requestOptions,
-                cancellationToken: cancellationToken).ConfigureAwait(false);
         }
     }
 }

@@ -4,7 +4,7 @@
 namespace Opik
 {
     /// <summary>
-    /// Internal endpoints for the queries Ollie chart widgets run<br/>
+    /// Saved queries Ollie chart and view widgets run<br/>
     /// If no httpClient is provided, a new one will be created.<br/>
     /// If no baseUri is provided, the default baseUri from OpenAPI spec will be used.
     /// </summary>

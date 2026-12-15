@@ -52,6 +52,12 @@ namespace Opik
         public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceLine>? Lines { get; set; }
 
         /// <summary>
+        /// What each custom rate added; absent when none applied
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("unit_lines")]
+        public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceUnitLine>? UnitLines { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -75,6 +81,9 @@ namespace Opik
         /// <param name="lines">
         /// The rates that went into the cost
         /// </param>
+        /// <param name="unitLines">
+        /// What each custom rate added; absent when none applied
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -85,7 +94,8 @@ namespace Opik
             global::Opik.CustomModelPriceResolutionCostSource? costSource,
             long? listVersion,
             global::Opik.CustomModelPriceMatch? match,
-            global::System.Collections.Generic.IList<global::Opik.CustomModelPriceLine>? lines)
+            global::System.Collections.Generic.IList<global::Opik.CustomModelPriceLine>? lines,
+            global::System.Collections.Generic.IList<global::Opik.CustomModelPriceUnitLine>? unitLines)
         {
             this.Model = model;
             this.Provider = provider;
@@ -94,6 +104,7 @@ namespace Opik
             this.ListVersion = listVersion;
             this.Match = match;
             this.Lines = lines;
+            this.UnitLines = unitLines;
         }
 
         /// <summary>

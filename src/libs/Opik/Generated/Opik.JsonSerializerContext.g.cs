@@ -887,10 +887,16 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ManualEvaluationRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ManualEvaluationRequestEntityType), TypeInfoPropertyName = "ManualEvaluationRequestEntityType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceAliasOf))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceField))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceFieldCategory), TypeInfoPropertyName = "CustomModelPriceFieldCategory2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceFieldUnit), TypeInfoPropertyName = "CustomModelPriceFieldUnit2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceList))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.CustomModelPriceRow>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceRow))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.CustomModelPriceField>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceRate))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceRowKind), TypeInfoPropertyName = "CustomModelPriceRowKind2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.CustomModelPriceRate>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceCatalog))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.CustomModelPriceCatalogEntry>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceCatalogEntry))]
@@ -899,11 +905,14 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceRowRef))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceHistoryEntry))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceHistoryEntryAction), TypeInfoPropertyName = "CustomModelPriceHistoryEntryAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceHistoryEntryEntity), TypeInfoPropertyName = "CustomModelPriceHistoryEntryEntity2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceHistoryPage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.CustomModelPriceHistoryEntry>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceChange))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceFieldChange))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceReplaceResult))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.CustomModelPriceChange>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.CustomModelPriceFieldChange>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.Problem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.Problem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProblemCode), TypeInfoPropertyName = "ProblemCode2")]
@@ -915,7 +924,13 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceResolution))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceResolutionCostSource), TypeInfoPropertyName = "CustomModelPriceResolutionCostSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.CustomModelPriceLine>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.CustomModelPriceUnitLine>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceUnitLine))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceResolveRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceResolutions))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.CustomModelPriceResolution>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceResolveBatch))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Opik.CustomModelPriceResolveRequest>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OllamaModel))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OllamaInstanceBaseUrlRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.OllamaConnectionTestResponse))]
@@ -1010,6 +1025,16 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ErrorMessageDetailed))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProjectRetrieveDetailed))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProjectUpdate))]
+    internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProjectUpdateVisibility), TypeInfoPropertyName = "ProjectUpdateVisibility2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.Prompt))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.PromptType), TypeInfoPropertyName = "PromptType2")]
@@ -1025,16 +1050,6 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.PromptVersionDetail))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.PromptVersionDetailType), TypeInfoPropertyName = "PromptVersionDetailType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.PromptVersionDetailVersionType), TypeInfoPropertyName = "PromptVersionDetailVersionType2")]
-    internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.PromptVersionDetailTemplateStructure), TypeInfoPropertyName = "PromptVersionDetailTemplateStructure2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ErrorMessageDetail))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CreatePromptVersionDetail))]
@@ -1444,9 +1459,12 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.BridgeCommandResultRequestStatus?), TypeInfoPropertyName = "NullableBridgeCommandResultRequestStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.LocalRunnerJobResultRequestStatus?), TypeInfoPropertyName = "NullableLocalRunnerJobResultRequestStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ManualEvaluationRequestEntityType?), TypeInfoPropertyName = "NullableManualEvaluationRequestEntityType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceFieldCategory?), TypeInfoPropertyName = "NullableCustomModelPriceFieldCategory2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceFieldUnit?), TypeInfoPropertyName = "NullableCustomModelPriceFieldUnit2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceRowKind?), TypeInfoPropertyName = "NullableCustomModelPriceRowKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceCatalogEntryType?), TypeInfoPropertyName = "NullableCustomModelPriceCatalogEntryType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceHistoryEntryAction?), TypeInfoPropertyName = "NullableCustomModelPriceHistoryEntryAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceHistoryEntryEntity?), TypeInfoPropertyName = "NullableCustomModelPriceHistoryEntryEntity2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ProblemCode?), TypeInfoPropertyName = "NullableProblemCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceLineSource?), TypeInfoPropertyName = "NullableCustomModelPriceLineSource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CustomModelPriceResolutionCostSource?), TypeInfoPropertyName = "NullableCustomModelPriceResolutionCostSource2")]
@@ -1523,6 +1541,16 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ViewVersionCreateType?), TypeInfoPropertyName = "NullableViewVersionCreateType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.ViewVersionSummaryAuthor?), TypeInfoPropertyName = "NullableViewVersionSummaryAuthor2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.BreakdownConfigField?), TypeInfoPropertyName = "NullableBreakdownConfigField2")]
+    internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.WorkspaceSpanMetricRequestMetricType?), TypeInfoPropertyName = "NullableWorkspaceSpanMetricRequestMetricType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.WorkspaceSpanMetricRequestInterval?), TypeInfoPropertyName = "NullableWorkspaceSpanMetricRequestInterval2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.CreateDatasetItemsFromJsonRequestFormat?), TypeInfoPropertyName = "NullableCreateDatasetItemsFromJsonRequestFormat2")]
@@ -1541,16 +1569,6 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.FindFeedbackScoreNames1Type?), TypeInfoPropertyName = "NullableFindFeedbackScoreNames1Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.GetSpanStatsType?), TypeInfoPropertyName = "NullableGetSpanStatsType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnyOf<global::Opik.ChatCompletionResponse, global::Opik.ErrorMessage>?), TypeInfoPropertyName = "NullableAnyOfChatCompletionResponseErrorMessage2")]
-    internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnyOf<global::Opik.ExperimentItem, global::Opik.ErrorMessage>?), TypeInfoPropertyName = "NullableAnyOfExperimentItemErrorMessage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnyOf<global::Opik.DatasetItem, global::Opik.ErrorMessage>?), TypeInfoPropertyName = "NullableAnyOfDatasetItemErrorMessage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Opik.AnyOf<global::Opik.ExperimentPublic, global::Opik.ErrorMessagePublic>?), TypeInfoPropertyName = "NullableAnyOfExperimentPublicErrorMessagePublic2")]
@@ -1702,11 +1720,17 @@ namespace Opik
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.LocalRunner>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.BridgeCommandItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CustomModelPriceRow>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CustomModelPriceField>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CustomModelPriceRate>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CustomModelPriceCatalogEntry>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CustomModelPriceHistoryEntry>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CustomModelPriceChange>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CustomModelPriceFieldChange>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.Problem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CustomModelPriceLine>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CustomModelPriceUnitLine>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CustomModelPriceResolution>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.CustomModelPriceResolveRequest>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.StudioMetric>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.StudioMessage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Opik.StudioMetricWrite>))]
@@ -2577,6 +2601,14 @@ namespace Opik
 
                     || typeToConvert == typeof(global::Opik.ManualEvaluationRequestEntityType?)
 
+                    || typeToConvert == typeof(global::Opik.CustomModelPriceFieldCategory)
+
+                    || typeToConvert == typeof(global::Opik.CustomModelPriceFieldCategory?)
+
+                    || typeToConvert == typeof(global::Opik.CustomModelPriceFieldUnit)
+
+                    || typeToConvert == typeof(global::Opik.CustomModelPriceFieldUnit?)
+
                     || typeToConvert == typeof(global::Opik.CustomModelPriceRowKind)
 
                     || typeToConvert == typeof(global::Opik.CustomModelPriceRowKind?)
@@ -2588,6 +2620,10 @@ namespace Opik
                     || typeToConvert == typeof(global::Opik.CustomModelPriceHistoryEntryAction)
 
                     || typeToConvert == typeof(global::Opik.CustomModelPriceHistoryEntryAction?)
+
+                    || typeToConvert == typeof(global::Opik.CustomModelPriceHistoryEntryEntity)
+
+                    || typeToConvert == typeof(global::Opik.CustomModelPriceHistoryEntryEntity?)
 
                     || typeToConvert == typeof(global::Opik.ProblemCode)
 
@@ -4836,6 +4872,26 @@ namespace Opik
                     return new global::Opik.JsonConverters.ManualEvaluationRequestEntityTypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Opik.CustomModelPriceFieldCategory))
+                {
+                    return new global::Opik.JsonConverters.CustomModelPriceFieldCategoryJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.CustomModelPriceFieldCategory?))
+                {
+                    return new global::Opik.JsonConverters.CustomModelPriceFieldCategoryNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.CustomModelPriceFieldUnit))
+                {
+                    return new global::Opik.JsonConverters.CustomModelPriceFieldUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.CustomModelPriceFieldUnit?))
+                {
+                    return new global::Opik.JsonConverters.CustomModelPriceFieldUnitNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Opik.CustomModelPriceRowKind))
                 {
                     return new global::Opik.JsonConverters.CustomModelPriceRowKindJsonConverter();
@@ -4864,6 +4920,16 @@ namespace Opik
                 if (typeToConvert == typeof(global::Opik.CustomModelPriceHistoryEntryAction?))
                 {
                     return new global::Opik.JsonConverters.CustomModelPriceHistoryEntryActionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.CustomModelPriceHistoryEntryEntity))
+                {
+                    return new global::Opik.JsonConverters.CustomModelPriceHistoryEntryEntityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Opik.CustomModelPriceHistoryEntryEntity?))
+                {
+                    return new global::Opik.JsonConverters.CustomModelPriceHistoryEntryEntityNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Opik.ProblemCode))

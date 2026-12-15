@@ -4,7 +4,7 @@
 namespace Opik
 {
     /// <summary>
-    ///
+    /// Up to 100 spans, priced with one load of the prices
     /// </summary>
     public sealed partial class CustomModelPriceResolveRequest
     {
