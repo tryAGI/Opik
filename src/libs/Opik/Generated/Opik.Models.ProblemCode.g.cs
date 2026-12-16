@@ -47,6 +47,10 @@ namespace Opik
         /// <summary>
         ///
         /// </summary>
+        FarFromSaved,
+        /// <summary>
+        ///
+        /// </summary>
         FieldNotForKind,
         /// <summary>
         ///
@@ -211,6 +215,7 @@ namespace Opik
                 ProblemCode.CustomRatesDisabled => "custom_rates_disabled",
                 ProblemCode.DuplicateField => "duplicate_field",
                 ProblemCode.DuplicateRow => "duplicate_row",
+                ProblemCode.FarFromSaved => "far_from_saved",
                 ProblemCode.FieldNotForKind => "field_not_for_kind",
                 ProblemCode.InvalidFieldKey => "invalid_field_key",
                 ProblemCode.InvalidRatePer => "invalid_rate_per",
@@ -266,6 +271,7 @@ namespace Opik
                 "custom_rates_disabled" => ProblemCode.CustomRatesDisabled,
                 "duplicate_field" => ProblemCode.DuplicateField,
                 "duplicate_row" => ProblemCode.DuplicateRow,
+                "far_from_saved" => ProblemCode.FarFromSaved,
                 "field_not_for_kind" => ProblemCode.FieldNotForKind,
                 "invalid_field_key" => ProblemCode.InvalidFieldKey,
                 "invalid_rate_per" => ProblemCode.InvalidRatePer,

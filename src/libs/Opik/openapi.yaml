@@ -1780,6 +1780,12 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorMessage"
+        "429":
+          description: Too Many Requests
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorMessage"
   /v1/private/analytics-queries:
     post:
       tags:
@@ -5003,7 +5009,7 @@ paths:
         "204":
           description: No Content
         "403":
-          description: "The caller lacks the workspace settings permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
+          description: "The caller lacks the guardrail policy update permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
           content:
             application/json:
               schema:
@@ -5082,7 +5088,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/GuardrailModelPage"
         "403":
-          description: "Guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
+          description: "The caller lacks the guardrail policy view permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
           content:
             application/json:
               schema:
@@ -5141,7 +5147,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/ErrorMessage"
         "403":
-          description: "The caller lacks the workspace settings permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
+          description: "The caller lacks the guardrail policy update permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
           content:
             application/json:
               schema:
@@ -5186,7 +5192,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/GuardrailModel"
         "403":
-          description: "Guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
+          description: "The caller lacks the guardrail policy view permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
           content:
             application/json:
               schema:
@@ -5220,7 +5226,7 @@ paths:
         "204":
           description: No Content
         "403":
-          description: "The caller lacks the workspace settings permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
+          description: "The caller lacks the guardrail policy update permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
           content:
             application/json:
               schema:
@@ -5259,7 +5265,7 @@ paths:
         "204":
           description: No Content
         "403":
-          description: "The caller lacks the workspace settings permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
+          description: "The caller lacks the guardrail policy update permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
           content:
             application/json:
               schema:
@@ -5298,7 +5304,7 @@ paths:
         "204":
           description: No Content
         "403":
-          description: "The caller lacks the workspace settings permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
+          description: "The caller lacks the guardrail policy update permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
           content:
             application/json:
               schema:
@@ -5344,7 +5350,7 @@ paths:
                 type: string
                 format: binary
         "403":
-          description: "Guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
+          description: "The caller lacks the guardrail policy view permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
           content:
             application/json:
               schema:
@@ -5397,7 +5403,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/GuardrailTrainingRunPage"
         "403":
-          description: "Guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
+          description: "The caller lacks the guardrail policy view permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
           content:
             application/json:
               schema:
@@ -5456,7 +5462,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/ErrorMessage"
         "403":
-          description: "The caller lacks the workspace settings permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
+          description: "The caller lacks the guardrail policy update permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
           content:
             application/json:
               schema:
@@ -5513,7 +5519,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/GuardrailTrainingRun"
         "403":
-          description: "Guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
+          description: "The caller lacks the guardrail policy view permission, or guardrail fine-tuning is not enabled for this deployment, or guardrails are not enabled for the workspace's organization"
           content:
             application/json:
               schema:
@@ -22672,6 +22678,7 @@ components:
             - no_base
             - priced_per_unit
             - price_out_of_range
+            - far_from_saved
             - not_a_list
             - custom_rates_disabled
             - too_many_rates
@@ -22771,6 +22778,9 @@ components:
           type: integer
           description: The organization's list version it was priced with; 0 for the built-in list only
           format: int64
+        cost_version:
+          type: string
+          description: The total_estimated_cost_version a span priced this way gets; blank for no cost
         match:
           $ref: "#/components/schemas/CustomModelPriceMatch"
         lines:
@@ -22783,6 +22793,12 @@ components:
           description: What each custom rate added; absent when none applied
           items:
             $ref: "#/components/schemas/CustomModelPriceUnitLine"
+        row_providers:
+          type: array
+          description: "For a model with no provider and no price: the providers of the organization's rows for it, which only spans with that provider use; absent otherwise"
+          items:
+            type: string
+            description: "For a model with no provider and no price: the providers of the organization's rows for it, which only spans with that provider use; absent otherwise"
     CustomModelPriceUnitLine:
       type: object
       properties:
@@ -22823,6 +22839,10 @@ components:
             description: "A span's usage, with the keys an SDK sends; empty prices nothing"
             format: int32
           description: "A span's usage, with the keys an SDK sends; empty prices nothing"
+        list_version:
+          type: integer
+          description: "Prices with the organization's rows as they were at this list version, as a span stamped with it was; 0 for built-in prices only. Absent prices with the current list"
+          format: int64
       description: "Up to 100 spans, priced with one load of the prices"
     CustomModelPriceResolutions:
       type: object
