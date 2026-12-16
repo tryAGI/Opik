@@ -28,6 +28,12 @@ namespace Opik
         public global::System.Collections.Generic.Dictionary<string, int>? Usage { get; set; }
 
         /// <summary>
+        /// Prices with the organization's rows as they were at this list version, as a span stamped with it was; 0 for built-in prices only. Absent prices with the current list
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("list_version")]
+        public long? ListVersion { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -41,17 +47,22 @@ namespace Opik
         /// <param name="usage">
         /// A span's usage, with the keys an SDK sends; empty prices nothing
         /// </param>
+        /// <param name="listVersion">
+        /// Prices with the organization's rows as they were at this list version, as a span stamped with it was; 0 for built-in prices only. Absent prices with the current list
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CustomModelPriceResolveRequest(
             string model,
             string? provider,
-            global::System.Collections.Generic.Dictionary<string, int>? usage)
+            global::System.Collections.Generic.Dictionary<string, int>? usage,
+            long? listVersion)
         {
             this.Model = model ?? throw new global::System.ArgumentNullException(nameof(model));
             this.Provider = provider;
             this.Usage = usage;
+            this.ListVersion = listVersion;
         }
 
         /// <summary>

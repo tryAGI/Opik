@@ -40,6 +40,12 @@ namespace Opik
         public long? ListVersion { get; set; }
 
         /// <summary>
+        /// The total_estimated_cost_version a span priced this way gets; blank for no cost
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("cost_version")]
+        public string? CostVersion { get; set; }
+
+        /// <summary>
         /// Absent when no row prices the model
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("match")]
@@ -56,6 +62,12 @@ namespace Opik
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("unit_lines")]
         public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceUnitLine>? UnitLines { get; set; }
+
+        /// <summary>
+        /// For a model with no provider and no price: the providers of the organization's rows for it, which only spans with that provider use; absent otherwise
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("row_providers")]
+        public global::System.Collections.Generic.IList<string>? RowProviders { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -75,6 +87,9 @@ namespace Opik
         /// <param name="listVersion">
         /// The organization's list version it was priced with; 0 for the built-in list only
         /// </param>
+        /// <param name="costVersion">
+        /// The total_estimated_cost_version a span priced this way gets; blank for no cost
+        /// </param>
         /// <param name="match">
         /// Absent when no row prices the model
         /// </param>
@@ -83,6 +98,9 @@ namespace Opik
         /// </param>
         /// <param name="unitLines">
         /// What each custom rate added; absent when none applied
+        /// </param>
+        /// <param name="rowProviders">
+        /// For a model with no provider and no price: the providers of the organization's rows for it, which only spans with that provider use; absent otherwise
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -93,18 +111,22 @@ namespace Opik
             string? cost,
             global::Opik.CustomModelPriceResolutionCostSource? costSource,
             long? listVersion,
+            string? costVersion,
             global::Opik.CustomModelPriceMatch? match,
             global::System.Collections.Generic.IList<global::Opik.CustomModelPriceLine>? lines,
-            global::System.Collections.Generic.IList<global::Opik.CustomModelPriceUnitLine>? unitLines)
+            global::System.Collections.Generic.IList<global::Opik.CustomModelPriceUnitLine>? unitLines,
+            global::System.Collections.Generic.IList<string>? rowProviders)
         {
             this.Model = model;
             this.Provider = provider;
             this.Cost = cost;
             this.CostSource = costSource;
             this.ListVersion = listVersion;
+            this.CostVersion = costVersion;
             this.Match = match;
             this.Lines = lines;
             this.UnitLines = unitLines;
+            this.RowProviders = rowProviders;
         }
 
         /// <summary>

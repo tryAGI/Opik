@@ -494,6 +494,9 @@ namespace Opik
         /// <param name="usage">
         /// A span's usage, with the keys an SDK sends; empty prices nothing
         /// </param>
+        /// <param name="listVersion">
+        /// Prices with the organization's rows as they were at this list version, as a span stamped with it was; 0 for built-in prices only. Absent prices with the current list
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -501,6 +504,7 @@ namespace Opik
             string model,
             string? provider = default,
             global::System.Collections.Generic.Dictionary<string, int>? usage = default,
+            long? listVersion = default,
             global::Opik.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -509,6 +513,7 @@ namespace Opik
                 Model = model,
                 Provider = provider,
                 Usage = usage,
+                ListVersion = listVersion,
             };
 
             return await ResolveModelPriceAsync(
