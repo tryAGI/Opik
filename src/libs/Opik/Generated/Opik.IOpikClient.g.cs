@@ -81,6 +81,10 @@ namespace Opik
         /// </summary>
         public global::Opik.AutoSDKClientOptions Options { get; }
 
+        /// <summary>
+        /// Creates idempotency keys for generated idempotent requests when the caller does not provide one.
+        /// </summary>
+        public global::System.Func<string> CreateIdempotencyKey { get; set; }
 
         /// <summary>
         ///
@@ -167,6 +171,16 @@ namespace Opik
         /// Environment related resources.
         /// </summary>
         public EnvironmentsClient Environments { get; }
+
+        /// <summary>
+        /// Internal endpoint for evaluation starter build results.
+        /// </summary>
+        public EvaluationStarterBuildReportsClient EvaluationStarterBuildReports { get; }
+
+        /// <summary>
+        /// Ready-made dataset and test suite definitions offered per project.
+        /// </summary>
+        public EvaluationStartersClient EvaluationStarters { get; }
 
         /// <summary>
         /// Experiment resources.

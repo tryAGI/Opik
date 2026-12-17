@@ -33,6 +33,13 @@ namespace Opik
         public global::Opik.CustomModelPriceRow? TargetRow { get; set; }
 
         /// <summary>
+        /// How the Cost center lists the row the name matched: override, custom or alias; absent for a built-in price
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("type")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Opik.JsonConverters.CustomModelPriceMatchTypeJsonConverter))]
+        public global::Opik.CustomModelPriceMatchType? Type { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -51,6 +58,9 @@ namespace Opik
         /// <param name="targetRow">
         /// One of the organization's price rows, in the shape the replace endpoint accepts back
         /// </param>
+        /// <param name="type">
+        /// How the Cost center lists the row the name matched: override, custom or alias; absent for a built-in price
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -58,12 +68,14 @@ namespace Opik
             string? provider,
             string? nameForm,
             global::Opik.CustomModelPriceRow? row,
-            global::Opik.CustomModelPriceRow? targetRow)
+            global::Opik.CustomModelPriceRow? targetRow,
+            global::Opik.CustomModelPriceMatchType? type)
         {
             this.Provider = provider;
             this.NameForm = nameForm;
             this.Row = row;
             this.TargetRow = targetRow;
+            this.Type = type;
         }
 
         /// <summary>

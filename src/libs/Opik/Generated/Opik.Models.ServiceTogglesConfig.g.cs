@@ -213,6 +213,13 @@ namespace Opik
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("evaluationStartersEnabled")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required bool EvaluationStartersEnabled { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("projectHomepageEnabled")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required bool ProjectHomepageEnabled { get; set; }
@@ -286,6 +293,7 @@ namespace Opik
         /// <param name="ollieEnabled"></param>
         /// <param name="agentInsightsEnabled"></param>
         /// <param name="agentInsightsGuidanceEnabled"></param>
+        /// <param name="evaluationStartersEnabled"></param>
         /// <param name="projectHomepageEnabled"></param>
         /// <param name="annotationQueueAutomationEnabled"></param>
         /// <param name="eventBridgeAlertsEnabled"></param>
@@ -331,6 +339,7 @@ namespace Opik
             bool ollieEnabled,
             bool agentInsightsEnabled,
             bool agentInsightsGuidanceEnabled,
+            bool evaluationStartersEnabled,
             bool projectHomepageEnabled,
             bool annotationQueueAutomationEnabled,
             bool eventBridgeAlertsEnabled,
@@ -368,6 +377,7 @@ namespace Opik
             this.OllieEnabled = ollieEnabled;
             this.AgentInsightsEnabled = agentInsightsEnabled;
             this.AgentInsightsGuidanceEnabled = agentInsightsGuidanceEnabled;
+            this.EvaluationStartersEnabled = evaluationStartersEnabled;
             this.ProjectHomepageEnabled = projectHomepageEnabled;
             this.AnnotationQueueAutomationEnabled = annotationQueueAutomationEnabled;
             this.EventBridgeAlertsEnabled = eventBridgeAlertsEnabled;
