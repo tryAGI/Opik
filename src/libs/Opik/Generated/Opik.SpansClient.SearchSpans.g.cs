@@ -1234,6 +1234,10 @@ namespace Opik
         /// Truncate image included in either input, output or metadata<br/>
         /// Default Value: true
         /// </param>
+        /// <param name="stripAttachments">
+        /// If true, returns attachment references like [file.png]; if false, downloads and reinjects stripped attachments<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="exclude">
         /// Fields to exclude from the response
         /// </param>
@@ -1255,6 +1259,7 @@ namespace Opik
             int? limit = default,
             global::System.Guid? lastRetrievedId = default,
             bool? truncate = default,
+            bool? stripAttachments = default,
             global::System.Collections.Generic.IList<global::Opik.SpanSearchStreamRequestPublicExcludeItem>? exclude = default,
             global::System.DateTime? fromTime = default,
             global::System.DateTime? toTime = default,
@@ -1271,6 +1276,7 @@ namespace Opik
                 Limit = limit,
                 LastRetrievedId = lastRetrievedId,
                 Truncate = truncate,
+                StripAttachments = stripAttachments,
                 Exclude = exclude,
                 FromTime = fromTime,
                 ToTime = toTime,

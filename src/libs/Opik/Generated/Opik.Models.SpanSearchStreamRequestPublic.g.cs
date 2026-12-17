@@ -60,6 +60,13 @@ namespace Opik
         public bool? Truncate { get; set; }
 
         /// <summary>
+        /// If true, returns attachment references like [file.png]; if false, downloads and reinjects stripped attachments<br/>
+        /// Default Value: false
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("strip_attachments")]
+        public bool? StripAttachments { get; set; }
+
+        /// <summary>
         /// Fields to exclude from the response
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("exclude")]
@@ -100,6 +107,10 @@ namespace Opik
         /// Truncate image included in either input, output or metadata<br/>
         /// Default Value: true
         /// </param>
+        /// <param name="stripAttachments">
+        /// If true, returns attachment references like [file.png]; if false, downloads and reinjects stripped attachments<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="exclude">
         /// Fields to exclude from the response
         /// </param>
@@ -121,6 +132,7 @@ namespace Opik
             int? limit,
             global::System.Guid? lastRetrievedId,
             bool? truncate,
+            bool? stripAttachments,
             global::System.Collections.Generic.IList<global::Opik.SpanSearchStreamRequestPublicExcludeItem>? exclude,
             global::System.DateTime? fromTime,
             global::System.DateTime? toTime)
@@ -133,6 +145,7 @@ namespace Opik
             this.Limit = limit;
             this.LastRetrievedId = lastRetrievedId;
             this.Truncate = truncate;
+            this.StripAttachments = stripAttachments;
             this.Exclude = exclude;
             this.FromTime = fromTime;
             this.ToTime = toTime;
