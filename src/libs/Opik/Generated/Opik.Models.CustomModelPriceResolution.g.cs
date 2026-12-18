@@ -58,7 +58,7 @@ namespace Opik
         public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceLine>? Lines { get; set; }
 
         /// <summary>
-        /// What each custom rate added; absent when none applied
+        /// What each custom rate billed; absent when none applied
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("unit_lines")]
         public global::System.Collections.Generic.IList<global::Opik.CustomModelPriceUnitLine>? UnitLines { get; set; }
@@ -97,7 +97,7 @@ namespace Opik
         /// The rates that went into the cost
         /// </param>
         /// <param name="unitLines">
-        /// What each custom rate added; absent when none applied
+        /// What each custom rate billed; absent when none applied
         /// </param>
         /// <param name="rowProviders">
         /// For a model with no provider and no price: the providers of the organization's rows for it, which only spans with that provider use; absent otherwise
