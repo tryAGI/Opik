@@ -4,7 +4,7 @@
 namespace Opik
 {
     /// <summary>
-    /// What one of the organization's custom rates added on top of the token cost
+    /// What one of the organization's custom rates billed. A rate on a built-in token slice (audio_input_tokens, audio_output_tokens, reasoning_tokens) bills tokens the input or output already count, so its cost is part of the token cost; every other rate bills on top of it
     /// </summary>
     public sealed partial class CustomModelPriceUnitLine
     {
@@ -39,7 +39,7 @@ namespace Opik
         public long? RatePer { get; set; }
 
         /// <summary>
-        /// The amount the usage carries under the key
+        /// The amount billed at the rate: the usage's count under the key, or for a built-in token slice the tokens split out of the input or output
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("amount")]
         public long? Amount { get; set; }
@@ -67,7 +67,7 @@ namespace Opik
         /// </param>
         /// <param name="ratePer"></param>
         /// <param name="amount">
-        /// The amount the usage carries under the key
+        /// The amount billed at the rate: the usage's count under the key, or for a built-in token slice the tokens split out of the input or output
         /// </param>
         /// <param name="cost">
         /// amount × rate ÷ rate_per, in USD
