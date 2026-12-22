@@ -16,11 +16,11 @@ namespace Opik
         public required bool PythonEvaluatorEnabled { get; set; }
 
         /// <summary>
-        ///
+        /// Included only in responses
         /// </summary>
+        /// <default>default!</default>
         [global::System.Text.Json.Serialization.JsonPropertyName("traceThreadPythonEvaluatorEnabled")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required bool TraceThreadPythonEvaluatorEnabled { get; set; }
+        public bool TraceThreadPythonEvaluatorEnabled { get; set; } = default!;
 
         /// <summary>
         ///
@@ -30,11 +30,11 @@ namespace Opik
         public required bool SpanLlmAsJudgeEnabled { get; set; }
 
         /// <summary>
-        ///
+        /// Included only in responses
         /// </summary>
+        /// <default>default!</default>
         [global::System.Text.Json.Serialization.JsonPropertyName("spanUserDefinedMetricPythonEnabled")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required bool SpanUserDefinedMetricPythonEnabled { get; set; }
+        public bool SpanUserDefinedMetricPythonEnabled { get; set; } = default!;
 
         /// <summary>
         ///
@@ -220,6 +220,13 @@ namespace Opik
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("opikConnectEnabled")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required bool OpikConnectEnabled { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("projectHomepageEnabled")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required bool ProjectHomepageEnabled { get; set; }
@@ -230,6 +237,13 @@ namespace Opik
         [global::System.Text.Json.Serialization.JsonPropertyName("annotationQueueAutomationEnabled")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required bool AnnotationQueueAutomationEnabled { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("optimizationStudioRunsEnabled")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required bool OptimizationStudioRunsEnabled { get; set; }
 
         /// <summary>
         ///
@@ -266,9 +280,7 @@ namespace Opik
         /// Initializes a new instance of the <see cref="ServiceTogglesConfig" /> class.
         /// </summary>
         /// <param name="pythonEvaluatorEnabled"></param>
-        /// <param name="traceThreadPythonEvaluatorEnabled"></param>
         /// <param name="spanLlmAsJudgeEnabled"></param>
-        /// <param name="spanUserDefinedMetricPythonEnabled"></param>
         /// <param name="guardrailsEnabled"></param>
         /// <param name="guardrailsValidationsEnabled"></param>
         /// <param name="guardrailsFineTuningEnabled"></param>
@@ -294,8 +306,10 @@ namespace Opik
         /// <param name="agentInsightsEnabled"></param>
         /// <param name="agentInsightsGuidanceEnabled"></param>
         /// <param name="evaluationStartersEnabled"></param>
+        /// <param name="opikConnectEnabled"></param>
         /// <param name="projectHomepageEnabled"></param>
         /// <param name="annotationQueueAutomationEnabled"></param>
+        /// <param name="optimizationStudioRunsEnabled"></param>
         /// <param name="eventBridgeAlertsEnabled"></param>
         /// <param name="customRatesOrganizations">
         /// Included only in requests
@@ -307,14 +321,18 @@ namespace Opik
         /// <param name="topicsEnabled">
         /// Included only in responses
         /// </param>
+        /// <param name="traceThreadPythonEvaluatorEnabled">
+        /// Included only in responses
+        /// </param>
+        /// <param name="spanUserDefinedMetricPythonEnabled">
+        /// Included only in responses
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public ServiceTogglesConfig(
             bool pythonEvaluatorEnabled,
-            bool traceThreadPythonEvaluatorEnabled,
             bool spanLlmAsJudgeEnabled,
-            bool spanUserDefinedMetricPythonEnabled,
             bool guardrailsEnabled,
             bool guardrailsValidationsEnabled,
             bool guardrailsFineTuningEnabled,
@@ -340,13 +358,17 @@ namespace Opik
             bool agentInsightsEnabled,
             bool agentInsightsGuidanceEnabled,
             bool evaluationStartersEnabled,
+            bool opikConnectEnabled,
             bool projectHomepageEnabled,
             bool annotationQueueAutomationEnabled,
+            bool optimizationStudioRunsEnabled,
             bool eventBridgeAlertsEnabled,
             string? customRatesOrganizations,
             int? defaultPageSize,
             bool? customChartsEnabledForWorkspace,
-            bool? topicsEnabled)
+            bool? topicsEnabled,
+            bool traceThreadPythonEvaluatorEnabled = default!,
+            bool spanUserDefinedMetricPythonEnabled = default!)
         {
             this.PythonEvaluatorEnabled = pythonEvaluatorEnabled;
             this.TraceThreadPythonEvaluatorEnabled = traceThreadPythonEvaluatorEnabled;
@@ -378,8 +400,10 @@ namespace Opik
             this.AgentInsightsEnabled = agentInsightsEnabled;
             this.AgentInsightsGuidanceEnabled = agentInsightsGuidanceEnabled;
             this.EvaluationStartersEnabled = evaluationStartersEnabled;
+            this.OpikConnectEnabled = opikConnectEnabled;
             this.ProjectHomepageEnabled = projectHomepageEnabled;
             this.AnnotationQueueAutomationEnabled = annotationQueueAutomationEnabled;
+            this.OptimizationStudioRunsEnabled = optimizationStudioRunsEnabled;
             this.EventBridgeAlertsEnabled = eventBridgeAlertsEnabled;
             this.DefaultPageSize = defaultPageSize;
             this.CustomChartsEnabledForWorkspace = customChartsEnabledForWorkspace;
